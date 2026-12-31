@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Website Editor | Daniel Hughes Tattoos</title>
+<link rel="stylesheet" href="https://unpkg.com/grapesjs@0.22.13/dist/css/grapes.min.css">
+<link rel="stylesheet" href="/admin/editor.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="wordmark" href="/" aria-label="View website">DH <span>WEBSITE STUDIO</span></a>
+  <div class="top-actions">
+    <span id="save-status" class="status">Not connected</span>
+    <button id="preview-btn" class="button subtle" disabled>Preview</button>
+    <button id="save-btn" class="button" disabled>Save draft</button>
+    <button id="publish-btn" class="button primary" disabled>Publish</button>
+    <button id="logout-btn" class="button subtle" hidden>Log out</button>
+  </div>
+</header>
+<section id="login-panel" class="login-shell">
+  <div class="login-card">
+    <p class="eyebrow">PRIVATE ADMIN AREA</p>
+    <h1>Website Studio</h1>
+    <p>Sign in with your authorised studio email. We'll send you a secure one-time login link.</p>
+    <form id="login-form">
+      <label for="email">Email address</label>
+      <input id="email" type="email" value="dontdoadan@icloud.com" autocomplete="email" required>
+      <button class="button primary full" type="submit">Email me a login link</button>
+    </form>
+    <p id="login-message" class="message" role="status"></p>
+  </div>
+</section>
+<main id="editor-shell" hidden>
+  <aside class="sidebar">
+    <div class="side-heading">PAGE</div>
+    <button class="side-item active">Homepage <small>/</small></button>
+    <div class="side-heading">EDITING</div>
+    <p class="side-help">Select any element on the page to edit its text, image, link or styling. Drag blocks from the Blocks panel into the page.</p>
+    <div id="blocks-panel"></div>
+    <div class="side-heading">MEDIA</div>
+    <label class="upload-button" for="media-upload">Upload image</label>
+    <input id="media-upload" type="file" accept="image/jpeg,image/png,image/webp,image/avif" hidden>
+    <p class="side-help">Images are stored in your private website media library and served publicly when used on the site.</p>
+    <div class="side-heading">PAGE ACTIONS</div>
+    <button id="reload-btn" class="side-action">Reload saved version</button>
+    <a class="side-action" href="/" target="_blank" rel="noopener">Open live website ↗</a>
+  </aside>
+  <section class="workspace">
+    <div class="canvas-toolbar">
+      <strong>Homepage canvas</strong>
+      <span>Click to select · Double-click text to edit · Drag to reorder</span>
+      <div class="device-actions">
+        <button data-device="desktop" class="device active" aria-label="Desktop preview">Desktop</button>
+        <button data-device="tablet" class="device" aria-label="Tablet preview">Tablet</button>
+        <button data-device="mobile" class="device" aria-label="Mobile preview">Mobile</button>
+      </div>
+    </div>
+    <div id="gjs"></div>
+  </section>
+  <aside class="inspector">
+    <div class="side-heading">STYLE &amp; SETTINGS</div>
+    <div id="traits-panel"></div>
+    <div id="styles-panel"></div>
+    <div class="side-heading">LAYERS</div>
+    <div id="layers-panel"></div>
+  </aside>
+</main>
+<div id="preview-modal" class="modal" hidden>
+  <div class="modal-head"><strong>Preview — unpublished changes</strong><button id="close-preview" class="button subtle">Close</button></div>
+  <iframe id="preview-frame" title="Website preview"></iframe>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://unpkg.com/grapesjs@0.22.13/dist/grapes.min.js"></script>
+<script src="/admin/editor.js"></script>
+</body></html>
