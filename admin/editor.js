@@ -118,8 +118,13 @@
     const { error } = await db.storage.from("tattoo-site-media").upload(path, file, { contentType: file.type });
     if (error) { setStatus("Upload failed: " + error.message, true); return; }
     const { data } = db.storage.from("tattoo-site-media").getPublicUrl(path);
-    editor.AssetManager.add({ src: data.publicUrl, name: file.name });
-    setStatus("Image uploaded");
+    const selected = editor.getSelected();
+    if (selected && selected.is("image")) {
+      selected.addAttributes({ src: data.publicUrl, alt: file.name });
+    } else {
+      editor.addComponents({ type: "image", attributes: { src: data.publicUrl, alt: file.name }, style: { width: "100%", height: "auto" } });
+    }
+    setStatus("Image uploaded — added to the page");
   }
 
   el("login-form").addEventListener("submit", sendLogin);
