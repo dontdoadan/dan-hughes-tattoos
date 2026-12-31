@@ -35,7 +35,7 @@
 
     editor = grapesjs.init({
       container: "#gjs", height: "100%", fromElement: false, storageManager: false,
-      canvas: { styles: ["/modular.css", "/dark-theme.css"] },
+      canvas: { styles: ["/modular.css"] },
       deviceManager: { devices: [
         { name: "Desktop", width: "" },
         { name: "Tablet", width: "768px", widthMedia: "992px" },
@@ -105,7 +105,7 @@
   function preview() {
     if (!editor) return;
     const css = editor.getCss().replace(/<\/style/gi, "<\\/style");
-    el("preview-frame").srcdoc = '<!doctype html><html lang="en-GB"><head><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/modular.css"><link rel="stylesheet" href="/dark-theme.css"><style>' + css + '</style></head><body>' + editor.getHtml() + '</body></html>';
+    el("preview-frame").srcdoc = '<!doctype html><html lang="en-GB"><head><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/modular.css"><style>' + css + '</style></head><body>' + editor.getHtml() + '</body></html>';
     el("preview-modal").hidden = false;
   }
 
