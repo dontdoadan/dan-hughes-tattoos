@@ -36,6 +36,11 @@
     editor = grapesjs.init({
       container: "#gjs", height: "100%", fromElement: false, storageManager: false,
       canvas: { styles: ["/modular.css", "/dark-theme.css"] },
+      deviceManager: { devices: [
+        { name: "Desktop", width: "" },
+        { name: "Tablet", width: "768px", widthMedia: "992px" },
+        { name: "Mobile", width: "390px", widthMedia: "480px" }
+      ] },
       panels: { defaults: [] },
       blockManager: { appendTo: "#blocks-panel", blocks: [
         { id: "section", label: "Section", category: "Layout", content: '<section class="mod-section"><div class="mod-wrap"><h2>New section heading</h2><p>Add your content here.</p></div></section>' },
