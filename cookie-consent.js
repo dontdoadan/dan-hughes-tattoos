@@ -54,14 +54,16 @@
   function removeAnalyticsCookies() {
     const names = document.cookie.split(';').map(item => item.trim().split('=')[0]);
     const googleNames = names.filter(name => name === '_ga' || name.indexOf('_ga_') === 0);
-    const hostParts = window.location.hostname.split('.');
-    const parentDomain = hostParts.length > 2 ? '.' + hostParts.slice(-2).join('.') : null;
+    const host = window.location.hostname;
+    const siteDomain = host === 'danhughestattoos.co.uk' || host.endsWith('.danhughestattoos.co.uk')
+      ? '.danhughestattoos.co.uk'
+      : null;
 
     googleNames.forEach(name => {
       const expired = name + '=; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
       document.cookie = expired;
       document.cookie = expired + '; domain=' + window.location.hostname;
-      if (parentDomain) document.cookie = expired + '; domain=' + parentDomain;
+      if (siteDomain) document.cookie = expired + '; domain=' + siteDomain;
     });
   }
 
