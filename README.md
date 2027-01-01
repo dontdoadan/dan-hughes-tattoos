@@ -10,7 +10,8 @@ A small, static website for a private tattoo studio in South London.
 - `enquire.html` — existing three-stage tattoo enquiry, including consent and secure submission to the existing backend.
 - `privacy.html` — existing privacy notice.
 - `site.css` — shared structural layout, typography, responsive navigation, rounded surfaces and form-page styles.
-- `dark-theme.css` — final dark navy, white, mint and blue colour layer, loaded after the shared styles on every page.
+- `modular.css` — shared responsive layout, typography and component system.
+- `dark-premium.css` — final graphite, warm-white and restrained stone-accent theme, loaded last across the homepage, enquiry, privacy and aftercare pages.
 - `site-nav.js` — closes the mobile menu when a link is chosen or Escape is pressed.
 - `backend/` — existing private enquiry intake implementation.
 
@@ -18,7 +19,7 @@ The site remains static HTML with no framework or build step. Google Fonts are l
 
 ## Design system
 
-- Warm off-white canvas, near-black typography and restrained stone accents.
+- Near-black and graphite surfaces, warm-white typography, restrained stone accents and consistent dark navigation.
 - Poppins body typography and Archivo Black display headings.
 - Centred content containers, modular cards, rounded panels and pill-shaped actions.
 - One consistent responsive navigation and visual language across homepage, enquiry, aftercare and privacy pages.
@@ -26,7 +27,7 @@ The site remains static HTML with no framework or build step. Google Fonts are l
 
 ## Release checklist
 
-1. Check homepage, enquiry and privacy pages at 320px, 390px, 768px and desktop widths.
+1. Check homepage, enquiry, privacy and aftercare pages at 320px, 390px, 768px and desktop widths.
 2. Test header/footer anchors, mobile menu, keyboard access and enquiry CTAs.
 3. Test all three enquiry form stages in a safe environment; do not send dummy customer enquiries to production.
 4. Verify Vercel preview build and production domain mapping.
