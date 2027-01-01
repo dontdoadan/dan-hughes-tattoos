@@ -19,11 +19,12 @@ The site remains static HTML with no framework or build step. Google Fonts are l
 
 ## Design system
 
-- Near-black and graphite surfaces, warm-white typography, restrained stone accents and consistent dark navigation.
-- Poppins body typography and Archivo Black display headings.
-- Centred content containers, modular cards, rounded panels and pill-shaped actions.
-- One consistent responsive navigation and visual language across homepage, enquiry, aftercare and privacy pages.
-- The existing three-stage Supabase enquiry flow and privacy copy are retained.
+- INKSIGHTS-inspired deep navy and graphite surfaces with turquoise/mint accents, Poppins typography, subtle ambient glow and rounded modular cards.
+- Homepage follows a structured journey: hero and selected artwork, trust points, project types, interactive project stages, portfolio, studio information, resources, FAQs and a clear enquiry CTA.
+- Hero artwork selector and project-stage explorer are lightweight, accessible interactions in `site-interactions.js`.
+- `inksights-system.css` provides the shared visual layer across homepage, enquiry, privacy and aftercare.
+- The existing three-stage enquiry form, Supabase intake endpoint, request payload, validation, consent and privacy wording remain in place.
+- The site remains static HTML with no framework or build step.
 
 ## Release checklist
 
