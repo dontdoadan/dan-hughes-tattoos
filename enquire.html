@@ -344,7 +344,7 @@
             </div>
             <div class="field full">
               <label for="description">Describe your idea *</label>
-              <textarea class="control" id="description" name="description" maxlength="4000" placeholder="What would you like tattooed? Include the subject, key details, overall feel and anything that is especially important to you. For a cover-up, describe or link to the existing tattoo too." required></textarea>
+              <textarea class="control" id="description" name="description" minlength="15" maxlength="2200" placeholder="What would you like tattooed? Include the subject, key details, overall feel and anything that is especially important to you. For a cover-up, describe or link to the existing tattoo too." required></textarea>
               <p class="hint">You don't need a fully formed design. A clear description of the idea and what you like is a good starting point.</p>
             </div>
             <div class="field full">
@@ -519,17 +519,19 @@
         }
         const placement = [data.get("placement"), data.get("placementDetails")]
           .map(value => String(value || "").trim()).filter(Boolean).join(" — ").slice(0, 120);
-        const descriptionParts = [
+        const creativeBrief = String(data.get("description") || "").trim();
+        const additionalProjectDetails = [
           "Work type: " + (data.get("projectCategory") || "Not specified"),
           "Approximate size: " + (data.get("size") || "Not specified"),
           "Preferred style: " + (data.get("style") || "Not specified"),
           "Colour preference: " + (data.get("colourPreference") || "Not specified"),
           "Existing tattoo: " + (data.get("existingWorkDetails") || "Not specified"),
-          "Project idea: " + (data.get("description") || ""),
           "Days available: " + (data.getAll("daysAvailable").join(", ") || "Not specified"),
           "Specific dates / availability: " + (data.get("specificDates") || "Not specified"),
           "Additional information: " + (data.get("additionalNotes") || "Not specified")
         ];
+        // Preserve the client's own project description ahead of optional metadata if the API limit is reached.
+        const combinedDescription = ["Project idea: " + creativeBrief, ...additionalProjectDetails].join("\n\n").slice(0, 3000);
         const payload = {
           requestId,
           website: honeypot,
@@ -541,7 +543,7 @@
           projectType: data.get("projectType"),
           placement,
           sessions: data.get("sessions"),
-          description: descriptionParts.join("\n\n").slice(0, 3000),
+          description: combinedDescription,
           referenceLinks: data.get("referenceLinks"),
           budgetRange: data.get("budget"),
           timeframe: data.get("timeframe"),
