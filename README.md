@@ -26,7 +26,7 @@ The site remains static HTML with no framework or build step. Google Fonts are l
 
 ## Release checklist
 
-1. Check homepage, enquiry and privacy pages at 320px, 390px, 768px and desktop widths.
+1. Check homepage, enquiry, privacy and aftercare pages at 320px, 390px, 768px and desktop widths.
 2. Test header/footer anchors, mobile menu, keyboard access and enquiry CTAs.
 3. Test all three enquiry form stages in a safe environment; do not send dummy customer enquiries to production.
 4. Verify Vercel preview build and production domain mapping.
