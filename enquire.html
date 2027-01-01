@@ -1,297 +1,507 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f2ed">
-  <meta name="description" content="Start a private tattoo commission with Daniel Hughes. Tell us about your custom black and grey realism tattoo idea and request a consultation.">
-  <title>Start Your Project — Daniel Hughes Tattoos</title>
-  <style>
-    :root{color-scheme:dark;--ink:#111210;--night:#181917;--ivory:#eae7df;--paper:#f4f1eb;--stone:#d2cec4;--soft:#9f9d95;--gold:#c2a483;--line:rgba(234,231,223,.15);--text:#282823}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--ivory);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
-    button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}
-    :focus-visible{outline:2px solid #9e7851;outline-offset:4px}.skip{position:absolute;top:-80px;left:15px;background:var(--paper);color:var(--text);padding:12px;z-index:20}.skip:focus{top:12px}
-    .site-header{max-width:1540px;margin:auto;padding:27px clamp(22px,4vw,70px);display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .wordmark{font-size:11px;font-weight:700;letter-spacing:.23em;text-transform:uppercase;text-decoration:none;line-height:1.5}
-    .return{font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#c5c1b7;display:inline-flex;align-items:center;gap:12px}.return span{font-size:20px;line-height:0}
-    .layout{display:grid;grid-template-columns:minmax(360px,.88fr) minmax(540px,1.12fr);max-width:1540px;margin:0 auto;min-height:calc(100vh - 90px)}
-    .editorial{padding:clamp(54px,6vw,100px) clamp(28px,6vw,100px) 50px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;min-height:700px;background:radial-gradient(circle at 85% 47%,rgba(171,140,105,.12) 0,transparent 41%),linear-gradient(145deg,#1a1b19,#10110f)}
-    .editorial:before{content:"";position:absolute;inset:22px;border:1px solid rgba(234,231,223,.07);pointer-events:none}
-    .eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.23em;color:var(--gold);line-height:1.6}
-    h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.07em;font-size:clamp(62px,6.2vw,110px);line-height:.96;margin:30px 0 28px;max-width:630px}
-    h1 em{font-weight:400;color:#c7ad91}.lead{font-size:15px;line-height:1.8;color:#afafa6;max-width:390px;margin:0}
-    .editorial-bottom{position:relative;z-index:1}.seal{height:225px;width:225px;border-radius:100%;border:1px solid #474139;display:grid;place-items:center;position:relative;margin:40px 0 32px auto}
-    .seal:before{content:"";position:absolute;inset:17px;border:1px solid #645b50;border-radius:50%}.seal:after{content:"";position:absolute;inset:50%;width:1px;height:174%;background:linear-gradient(to bottom,transparent,#665848,transparent);transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
-    .seal b{font-family:Georgia,serif;font-size:88px;letter-spacing:-.1em;font-weight:400;color:#9b8d7a;margin-left:-10px}
-    .editorial-foot{display:flex;gap:15px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#96948e}
-    .form-panel{background:var(--paper);color:var(--text);padding:clamp(32px,5vw,78px) clamp(24px,5.7vw,88px) 46px;min-width:0;display:flex;flex-direction:column}
-    .form-top{display:flex;align-items:center;justify-content:space-between;gap:20px;color:#7b7870;text-transform:uppercase;font-size:10px;letter-spacing:.19em}
-    .form-top strong{font-size:11px;color:#34332f;font-weight:600}
-    .progress{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0 clamp(34px,4vw,56px)}.progress span{height:2px;background:#d8d4c9;transition:background .25s ease}.progress span.active{background:#292823}
-    .stage-kicker{text-transform:uppercase;letter-spacing:.19em;font-size:10px;color:#8f795f;font-weight:600;margin:0 0 15px}
-    .step-title{font:400 clamp(39px,4.3vw,64px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.045em;margin:0 0 15px}
-    .step-copy{max-width:520px;font-size:14px;color:#77736b;line-height:1.8;margin:0 0 34px}
-    fieldset{min-width:0;border:0;padding:0;margin:0}fieldset[hidden]{display:none!important}
-    .group{margin:0 0 26px}.field-label,.group legend{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#494640;margin:0 0 12px}
-    .field-label small{font-weight:400;letter-spacing:0;text-transform:none;color:#8d887f;font-size:11px}
-    .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-    .choice{position:relative;min-width:0}.choice input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;z-index:2}
-    .choice label{min-height:65px;padding:16px 15px;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #d7d2c8;background:rgba(255,255,255,.3);font-size:12px;line-height:1.4;color:#615c52;transition:background .17s,border-color .17s,color .17s}
-    .choice label:after{content:"+";color:#aba399;font-size:17px;line-height:1}.choice input:focus-visible+label{outline:2px solid #997c5a;outline-offset:2px}
-    .choice input:checked+label{background:#242521;border-color:#242521;color:#f7f3ea}.choice input:checked+label:after{content:"✓";color:#cab196}
-    .field{display:block;width:100%;background:#fffefb;border:1px solid #d4cec3;outline:0;border-radius:0;padding:15px 16px;color:#2a2925;font-size:14px;line-height:1.5;transition:border-color .15s,box-shadow .15s;min-height:52px}
-    .field:focus{border-color:#8b7159;box-shadow:0 0 0 2px rgba(139,113,89,.12)}.field::placeholder{color:#a7a29a}
-    textarea.field{min-height:130px;resize:vertical}select.field{appearance:none;background:#fffefb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' stroke='%235b5851' stroke-width='2' fill='none'/%3E%3C/svg%3E") right 17px center/12px no-repeat;padding-right:40px}
-    .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-    .hint{font-size:11px;line-height:1.65;color:#8d887d;margin:9px 0 0}
-    .consent{display:flex;align-items:flex-start;gap:12px;margin:15px 0 0;font-size:12px;line-height:1.7;color:#666159}
-    .consent input{flex:none;margin-top:3px;accent-color:#22221f;width:16px;height:16px}.consent a{text-underline-offset:3px}
-    .form-foot{margin-top:auto;padding-top:24px}.form-actions{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .btn{min-height:55px;border:1px solid #262722;padding:0 22px;text-transform:uppercase;letter-spacing:.15em;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:24px;transition:background .15s,color .15s,transform .15s}
-    .btn:hover{transform:translateY(-1px)}.btn-main{background:#22231f;color:#f2eee6;min-width:205px}.btn-main:hover{background:#4a4035}
-    .btn-back{border:0;background:transparent;padding:0;color:#615b52;min-width:65px;justify-content:flex-start}
-    .btn[hidden]{display:none!important}.submit-status{font-size:12px;color:#a0442f;min-height:17px;margin:15px 0 0;line-height:1.6}
-    .micro{border-top:1px solid #dad5ca;margin-top:30px;padding-top:21px;display:flex;justify-content:space-between;gap:18px;color:#898278;font-size:10px;line-height:1.7}
-    .success{padding:38px 0 22px}.success[hidden]{display:none}.success-mark{width:66px;height:66px;border:1px solid #9a866d;border-radius:50%;display:grid;place-items:center;font:34px Georgia,serif;margin-bottom:40px;color:#847055}
-    .success h2{font:400 clamp(46px,4vw,70px)/1.05 Georgia,serif;letter-spacing:-.06em;margin:0 0 24px}.success p{line-height:1.85;color:#6c675f;font-size:14px;max-width:490px}
-    .details{margin:29px 0;padding:22px 0;border-top:1px solid #dad5ca;border-bottom:1px solid #dad5ca;color:#4a463f;font-size:12px;line-height:2}
-    .details strong{font-weight:700}.sr-only{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
-    .trap{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
-    @media(max-width:1050px){.layout{grid-template-columns:minmax(300px,.8fr) minmax(420px,1.2fr)}.editorial{padding:70px 40px 40px}h1{font-size:65px}.seal{height:175px;width:175px}.seal b{font-size:65px}.form-panel{padding:50px 38px 35px}}
-    @media(max-width:760px){.site-header{padding:22px}.layout{display:block;min-height:0}.editorial{min-height:0;padding:48px 28px 38px}.editorial:before{inset:14px}.eyebrow{font-size:9px}h1{font-size:clamp(56px,12vw,80px);margin:24px 0}.lead{font-size:13px}.seal{display:none}.editorial-foot{margin-top:40px}.form-panel{padding:42px 26px 30px}.form-top{font-size:9px}.progress{margin:18px 0 38px}.step-title{font-size:45px}}
-    @media(max-width:430px){.site-header{padding:18px 20px}.return{font-size:10px}.return span{display:none}.editorial{padding:44px 24px 30px}h1{font-size:56px}.form-panel{padding:34px 20px 32px}.choices{gap:7px}.choice label{padding:12px 10px;min-height:68px;font-size:11px}.two{grid-template-columns:1fr;gap:0}.form-actions{gap:8px}.btn-main{min-width:0;flex:1;padding:0 14px}.micro{display:block}.micro span{display:block;margin:5px 0}.step-title{font-size:39px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-  </style>
+  <meta name="description" content="Tell Daniel Hughes about your custom black and grey realism tattoo project. Private appointments in South London.">
+  <link rel="canonical" href="https://danhughestattoos.co.uk/enquire.html">
+  <title>Start Your Tattoo Project — Daniel Hughes Tattoos</title>
   <link rel="stylesheet" href="/site.css">
   <link rel="stylesheet" href="/dark-theme.css">
   <link rel="stylesheet" href="/modular.css">
   <script src="/site-nav.js" defer></script>
-  <style>#project-form{scroll-margin-top:96px}@media(max-width:760px){#project-form{scroll-margin-top:76px}}</style>
-
+  <style>
+    .booking-page{--bf-bg:#f4f2ed;--bf-paper:#fffefa;--bf-ink:#171815;--bf-muted:#66665f;--bf-line:#dedbd2;--bf-sage:#e9e5dc;--bf-green:#71866a;--bf-radius:26px;background:var(--bf-bg)!important;color:var(--bf-ink)!important}
+    .booking-page *{box-sizing:border-box}
+    .booking-page .bf-skip{position:fixed;z-index:100;top:-80px;left:16px;padding:12px 18px;border-radius:12px;background:var(--bf-ink);color:white}
+    .booking-page .bf-skip:focus{top:12px}
+    .booking-page .bf-main{width:min(1120px,calc(100% - 48px));margin:48px auto 88px}
+    .booking-page .bf-heading{max-width:760px;margin:0 auto 30px;text-align:center}
+    .booking-page .bf-eyebrow{display:inline-flex;align-items:center;gap:9px;color:#79684f;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .booking-page .bf-eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#a89579}
+    .booking-page .bf-heading h1{margin:17px 0 13px;font-family:var(--mod-display,Arial,sans-serif);font-size:clamp(38px,5.3vw,62px);line-height:1.04;letter-spacing:-.065em;color:var(--bf-ink)}
+    .booking-page .bf-heading p{max-width:620px;margin:0 auto;color:var(--bf-muted);font-size:15px;line-height:1.75}
+    .booking-page .bf-layout{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.45fr);align-items:start;gap:18px}
+    .booking-page .bf-aside{position:sticky;top:108px;padding:30px;border:1px solid #ded8cc;border-radius:var(--bf-radius);background:var(--bf-sage)}
+    .booking-page .bf-aside h2{margin:0 0 11px;font-size:23px;line-height:1.15;letter-spacing:-.045em;font-weight:850;color:var(--bf-ink)}
+    .booking-page .bf-aside>p{margin:0;color:#5f5c54;font-size:13px;line-height:1.75}
+    .booking-page .bf-process{display:grid;gap:19px;margin:28px 0 26px;padding:0;list-style:none}
+    .booking-page .bf-process li{display:grid;grid-template-columns:31px 1fr;gap:12px;align-items:start}
+    .booking-page .bf-process b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff9ef;color:#77664f;font-size:11px}
+    .booking-page .bf-process strong{display:block;margin:1px 0 4px;font-size:13px;color:#292a25}
+    .booking-page .bf-process span{display:block;color:#66645c;font-size:12px;line-height:1.6}
+    .booking-page .bf-price{padding:17px 18px;border:1px solid #d3cbbd;border-radius:18px;background:rgba(255,255,255,.47)}
+    .booking-page .bf-price strong{display:block;margin-bottom:5px;font-size:12px;color:#393a33}
+    .booking-page .bf-price p{margin:0;color:#625f57;font-size:12px;line-height:1.65}
+    .booking-page .bf-aside-foot{margin:19px 0 0;color:#68665f;font-size:11px;line-height:1.6}
+    .booking-page .bf-card{min-width:0;padding:clamp(23px,3.6vw,42px);border:1px solid var(--bf-line);border-radius:var(--bf-radius);background:var(--bf-paper);box-shadow:0 14px 42px rgba(30,31,25,.045)}
+    .booking-page .bf-card-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:13px}
+    .booking-page .bf-card-head span:first-child{font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#66665e}
+    .booking-page .bf-step-count{font-size:11px;font-weight:800;color:#79684f;white-space:nowrap}
+    .booking-page .bf-progress{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:0 0 30px}
+    .booking-page .bf-progress span{height:4px;border-radius:99px;background:#e5e1d8;transition:background .18s}
+    .booking-page .bf-progress span.active{background:#81715b}
+    .booking-page .bf-step[hidden],.booking-page .bf-success[hidden]{display:none!important}
+    .booking-page .bf-step{border:0;padding:0;margin:0;min-width:0}
+    .booking-page .bf-step-kicker{margin:0 0 12px;color:#816e54;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+    .booking-page .bf-step h2{margin:0 0 10px;font-size:clamp(28px,3.2vw,39px);line-height:1.1;letter-spacing:-.055em;font-weight:900;color:var(--bf-ink)}
+    .booking-page .bf-step-intro{margin:0 0 25px;color:var(--bf-muted);font-size:13px;line-height:1.7}
+    .booking-page .bf-group{margin:0 0 22px;min-width:0}
+    .booking-page .bf-label,.booking-page .bf-group legend{display:block;margin:0 0 10px;padding:0;color:#44443e;font-size:11px;font-weight:850;letter-spacing:.075em;text-transform:uppercase}
+    .booking-page .bf-optional{margin-left:5px;color:#858178;font-size:10px;font-weight:500;letter-spacing:0;text-transform:none}
+    .booking-page .bf-help{margin:8px 0 0;color:#858178;font-size:11px;line-height:1.6}
+    .booking-page .bf-input,.booking-page .bf-select,.booking-page .bf-textarea{display:block;width:100%;min-height:51px;padding:13px 15px;border:1px solid #dcd8ce;border-radius:13px;background:#fff;color:#252620;font-family:inherit;font-size:13px;line-height:1.55;box-shadow:none}
+    .booking-page .bf-textarea{min-height:128px;resize:vertical}
+    .booking-page .bf-input::placeholder,.booking-page .bf-textarea::placeholder{color:#a09b91}
+    .booking-page .bf-input:focus,.booking-page .bf-select:focus,.booking-page .bf-textarea:focus{outline:0;border-color:#8c795e;box-shadow:0 0 0 3px rgba(140,121,94,.14)}
+    .booking-page .bf-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .booking-page .bf-option{position:relative;min-width:0}
+    .booking-page .bf-option input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
+    .booking-page .bf-option label{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:12px 14px;border:1px solid #e0dcd3;border-radius:13px;background:#faf9f5;color:#53534c;font-size:12px;font-weight:650;line-height:1.4;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+    .booking-page .bf-option label:after{content:"";flex:none;width:15px;height:15px;border:1px solid #c6c0b5;border-radius:50%;background:#fff}
+    .booking-page .bf-option input:checked+label{border-color:#262720;background:#262720;color:#fff}
+    .booking-page .bf-option input:checked+label:after{border:4px solid #262720;background:#d4c4aa;box-shadow:0 0 0 1px #d4c4aa}
+    .booking-page .bf-option input:focus-visible+label{outline:3px solid #8c795e;outline-offset:3px}
+    .booking-page .bf-two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .booking-page .bf-conditional{margin-top:12px;padding:15px;border:1px solid #e5dfd4;border-radius:15px;background:#f8f6f1}
+    .booking-page .bf-conditional[hidden]{display:none!important}
+    .booking-page .bf-note{margin:20px 0 0;padding:15px 17px;border-left:3px solid #a18b6e;border-radius:0 13px 13px 0;background:#f1eee7;color:#59564e;font-size:12px;line-height:1.65}
+    .booking-page .bf-note strong{color:#35352f}
+    .booking-page .bf-consents{display:grid;gap:13px;margin-top:21px}
+    .booking-page .bf-consent{display:grid;grid-template-columns:17px 1fr;gap:10px;align-items:start;color:#626158;font-size:11px;line-height:1.65}
+    .booking-page .bf-consent input{width:16px;height:16px;margin:2px 0 0;accent-color:#5c7055}
+    .booking-page .bf-consent a{color:#705b42;text-underline-offset:3px}
+    .booking-page .bf-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:27px;padding-top:21px;border-top:1px solid #e7e2d9}
+    .booking-page .bf-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:51px;padding:0 22px;border:1px solid #252620;border-radius:999px;background:#252620;color:#fff;font-family:inherit;font-size:12px;font-weight:850;cursor:pointer;transition:transform .16s,background .16s}
+    .booking-page .bf-button:hover{transform:translateY(-1px);background:#465440}
+    .booking-page .bf-button:disabled{opacity:.65;cursor:wait;transform:none}
+    .booking-page .bf-back{border:0;background:transparent;color:#5d5a52;padding-inline:3px}
+    .booking-page .bf-back:hover{background:transparent;color:#171815;text-decoration:underline}
+    .booking-page .bf-actions [hidden]{display:none!important}
+    .booking-page .bf-status{min-height:18px;margin:13px 0 0;color:#a34431;font-size:12px;line-height:1.6}
+    .booking-page .bf-status.is-pending{color:#6c6b60}
+    .booking-page .bf-legal{margin:13px 0 0;color:#8b867d;font-size:10px;line-height:1.6}
+    .booking-page .bf-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+    .booking-page .bf-success{padding:26px 0 12px}
+    .booking-page .bf-success-mark{display:grid;place-items:center;width:56px;height:56px;margin-bottom:27px;border:1px solid #9aab91;border-radius:50%;color:#5f7656;font-size:27px}
+    .booking-page .bf-success h2{margin:0 0 13px;font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-.06em;color:var(--bf-ink)}
+    .booking-page .bf-success p{max-width:530px;color:var(--bf-muted);font-size:13px;line-height:1.8}
+    .booking-page .bf-success-next{margin:22px 0;padding:17px 19px;border:1px solid var(--bf-line);border-radius:16px;background:#f8f6f1;color:#5b5a51;font-size:12px;line-height:1.75}
+    .booking-page .bf-footer{width:min(1120px,calc(100% - 48px));margin:0 auto;padding:22px 0 35px;border-top:1px solid var(--bf-line);display:flex;justify-content:space-between;gap:15px;color:#77756c;font-size:11px}
+    .booking-page .bf-footer a{color:#625640;text-underline-offset:3px}
+    @media(max-width:860px){.booking-page .bf-main{margin-top:32px}.booking-page .bf-layout{grid-template-columns:1fr}.booking-page .bf-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.booking-page .bf-aside h2{font-size:20px}.booking-page .bf-process{margin:0;gap:12px}.booking-page .bf-price{grid-column:1/-1}.booking-page .bf-aside-foot{grid-column:1/-1;margin-top:-7px}}
+    @media(max-width:600px){.booking-page .bf-main{width:calc(100% - 28px);margin:25px auto 55px}.booking-page .bf-heading{margin-bottom:22px}.booking-page .bf-heading h1{font-size:40px}.booking-page .bf-heading p{font-size:13px}.booking-page .bf-aside{grid-template-columns:1fr;padding:22px;gap:16px}.booking-page .bf-price,.booking-page .bf-aside-foot{grid-column:auto}.booking-page .bf-aside-foot{margin-top:0}.booking-page .bf-card{padding:23px 18px;border-radius:22px}.booking-page .bf-progress{margin-bottom:25px}.booking-page .bf-options{grid-template-columns:1fr 1fr}.booking-page .bf-two{grid-template-columns:1fr;gap:0}.booking-page .bf-step h2{font-size:30px}.booking-page .bf-footer{width:calc(100% - 32px);display:block}.booking-page .bf-footer span{display:block;margin:5px 0}}
+    @media(max-width:390px){.booking-page .bf-options{grid-template-columns:1fr}.booking-page .bf-actions{gap:7px}.booking-page .bf-button{padding:0 15px}.booking-page .bf-button:not(.bf-back){flex:1}}
+    @media(prefers-reduced-motion:reduce){.booking-page *{scroll-behavior:auto!important;transition:none!important}}
+  </style>
 </head>
-<body class="enquiry-page">
-  <a class="skip" href="#project-form">Skip to enquiry form</a>
+<body class="enquiry-page booking-page">
+  <a class="bf-skip" href="#project-form">Skip to the enquiry form</a>
   <header class="global-header">
     <div class="site-wrap global-header-inner">
       <a class="global-wordmark" href="/" aria-label="Daniel Hughes Tattoos, home"><span>Daniel Hughes</span><span>Tattoos</span></a>
       <nav class="global-nav" aria-label="Primary navigation">
         <a href="/#work">The work</a><a href="/#approach">The approach</a><a href="/#studio">The studio</a>
-        <a class="global-nav-cta" href="/enquire.html" aria-current="page">Enquiry form <span aria-hidden="true">↗</span></a>
+        <a class="global-nav-cta" href="/enquire.html" aria-current="page">Project enquiry <span aria-hidden="true">↗</span></a>
       </nav>
       <details class="mobile-navigation">
         <summary aria-label="Open navigation menu">Menu <span class="menu-lines" aria-hidden="true"></span></summary>
         <nav class="mobile-navigation-panel" aria-label="Mobile navigation">
-          <a href="/">Home</a><a href="/#work">The work</a><a href="/#approach">The approach</a><a href="/#studio">The studio</a>
-          <a href="/enquire.html" aria-current="page">Enquiry form ↗</a>
+          <a href="/">Home</a><a href="/#work">The work</a><a href="/#approach">The approach</a><a href="/#studio">The studio</a><a href="/enquire.html" aria-current="page">Project enquiry ↗</a>
         </nav>
       </details>
     </div>
   </header>
-  <main class="layout">
-    <aside class="editorial" aria-label="About your commission">
-      <div>
-        <p class="eyebrow">Private tattoo studio / South London<br>Custom black &amp; grey realism</p>
-        <h1>Something<br>worth <em>keeping.</em></h1>
-        <p class="lead">Every considered piece begins with a conversation. Tell me what you have in mind — the story, the placement, the scale — and we’ll explore what it could become.</p>
-      </div>
-      <div class="editorial-bottom">
-        <div class="seal" aria-hidden="true"><b>DH</b></div>
-        <div class="editorial-foot"><span>Made for you. Never off the shelf.</span><span>01 / 03</span></div>
-      </div>
-    </aside>
-    <section class="form-panel" id="project-form" aria-label="Tattoo commission enquiry">
-      <div id="form-shell">
-        <div class="form-top"><span>Commission enquiry</span><strong id="stage-number">Step 01 / 03</strong></div>
-        <div class="progress" aria-label="Form progress" role="img"><span class="active"></span><span></span><span></span></div>
-        <form id="enquiry-form" novalidate>
-          <div class="trap" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" autocomplete="off" tabindex="-1"></div>
-          <fieldset data-step="0">
-            <legend class="sr-only">Your tattoo idea</legend>
-            <p class="stage-kicker">01 / The idea</p>
-            <h2 class="step-title">What do you have in mind?</h2>
-            <p class="step-copy">Start with the basics. There’s no need for a finished design — your ideas are enough.</p>
-            <div class="group">
-              <div class="field-label" id="type-label">What kind of project is it? *</div>
-              <div class="choices" role="radiogroup" aria-labelledby="type-label">
-                <div class="choice"><input id="type1" type="radio" name="projectType" value="full-sleeve" required><label for="type1">Full sleeve</label></div>
-                <div class="choice"><input id="type2" type="radio" name="projectType" value="half-sleeve"><label for="type2">Half sleeve</label></div>
-                <div class="choice"><input id="type3" type="radio" name="projectType" value="leg-sleeve"><label for="type3">Leg sleeve</label></div>
-                <div class="choice"><input id="type4" type="radio" name="projectType" value="back-piece"><label for="type4">Back piece</label></div>
-                <div class="choice"><input id="type5" type="radio" name="projectType" value="chest-piece"><label for="type5">Chest piece</label></div>
-                <div class="choice"><input id="type6" type="radio" name="projectType" value="other-large-scale"><label for="type6">Other large-scale</label></div>
-                <div class="choice"><input id="type7" type="radio" name="projectType" value="smaller-piece"><label for="type7">Smaller piece</label></div>
-                <div class="choice"><input id="type8" type="radio" name="projectType" value="unsure"><label for="type8">I'm not sure yet</label></div>
+
+  <main class="bf-main">
+    <div class="bf-heading">
+      <span class="bf-eyebrow">Private commissions · South London · 18+</span>
+      <h1>Tell me what you have in mind.</h1>
+      <p>A few details will help me understand your idea, the scale of the work and whether it is the right fit. You do not need a finished design to enquire.</p>
+    </div>
+
+    <div class="bf-layout">
+      <aside class="bf-aside" aria-label="What happens after your enquiry">
+        <div>
+          <h2>What happens next?</h2>
+          <p>This is the first conversation, not a commitment to book. I review each project personally.</p>
+        </div>
+        <ol class="bf-process">
+          <li><b>01</b><div><strong>I review your idea</strong><span>I look at the concept, placement and scope.</span></div></li>
+          <li><b>02</b><div><strong>We discuss the details</strong><span>We work through the design direction, likely sessions and price.</span></div></li>
+          <li><b>03</b><div><strong>We agree a booking</strong><span>Dates are confirmed separately once the deposit is received.</span></div></li>
+        </ol>
+        <div class="bf-price">
+          <strong>Session and deposit guide</strong>
+          <p>Full-day sessions are £400. A 50% deposit is required to confirm an agreed appointment, paid at least 7 days beforehand. No payment is taken through this enquiry form.</p>
+        </div>
+        <p class="bf-aside-foot">Please do not include medical or other sensitive personal information in your project description.</p>
+      </aside>
+
+      <section class="bf-card" id="project-form" aria-label="Tattoo project enquiry">
+        <div id="form-shell">
+          <div class="bf-card-head"><span>Custom tattoo enquiry</span><span class="bf-step-count" id="step-count">Step 1 of 3</span></div>
+          <div class="bf-progress" id="progress" role="progressbar" aria-label="Enquiry progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><span class="active"></span><span></span><span></span></div>
+
+          <form id="enquiry-form" novalidate>
+            <div class="bf-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+
+            <fieldset class="bf-step" data-step="0">
+              <p class="bf-step-kicker">01 / Your idea</p>
+              <h2>What are we creating?</h2>
+              <p class="bf-step-intro">Start with the project type, placement and the main idea. We can develop the finer details together.</p>
+
+              <div class="bf-group">
+                <div class="bf-label" id="project-type-label">What type of tattoo are you considering? *</div>
+                <div class="bf-options" role="radiogroup" aria-labelledby="project-type-label">
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt1" value="full-sleeve" required><label for="pt1">Full sleeve</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt2" value="half-sleeve"><label for="pt2">Half sleeve</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt3" value="leg-sleeve"><label for="pt3">Leg sleeve</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt4" value="back-piece"><label for="pt4">Back piece</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt5" value="chest-piece"><label for="pt5">Chest piece</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt6" value="other-large-scale"><label for="pt6">Other large-scale</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt7" value="smaller-piece"><label for="pt7">Smaller piece</label></div>
+                  <div class="bf-option"><input type="radio" name="projectType" id="pt8" value="unsure"><label for="pt8">I'm not sure yet</label></div>
+                </div>
               </div>
-            </div>
-            <div class="group"><label class="field-label" for="placement">Where on the body? *</label><input class="field" id="placement" name="placement" required minlength="2" maxlength="120" autocomplete="off" placeholder="e.g. Outer forearm, full left arm, upper back"></div>
-            <div class="group"><label class="field-label" for="description">Tell me about your idea *</label><textarea class="field" id="description" name="description" required minlength="15" maxlength="3000" placeholder="Themes, imagery, meaning, style, composition — whatever you have in mind."></textarea><p class="hint">A few sentences are perfect. We can work through the finer details together.</p></div>
-          </fieldset>
-          <fieldset data-step="1" hidden>
-            <legend class="sr-only">Project planning</legend>
-            <p class="stage-kicker">02 / The plan</p>
-            <h2 class="step-title">Let's shape the project.</h2>
-            <p class="step-copy">A little context helps me understand the scale of the work and plan the right amount of time for it.</p>
-            <div class="group">
-              <div class="field-label" id="sessions-label">How much work are you planning? *</div>
-              <div class="choices" role="radiogroup" aria-labelledby="sessions-label">
-                <div class="choice"><input type="radio" id="s1" name="sessions" value="single" required><label for="s1">One session / smaller piece</label></div>
-                <div class="choice"><input type="radio" id="s2" name="sessions" value="multiple"><label for="s2">Multiple sessions</label></div>
-                <div class="choice"><input type="radio" id="s3" name="sessions" value="unsure"><label for="s3">I'd like your guidance</label></div>
+
+              <div class="bf-two">
+                <div class="bf-group">
+                  <label class="bf-label" for="placement">Where on the body? *</label>
+                  <input class="bf-input" id="placement" name="placement" required minlength="2" maxlength="120" placeholder="e.g. Outer forearm, full arm">
+                </div>
+                <div class="bf-group">
+                  <label class="bf-label" for="projectScale">Approximate size <span class="bf-optional">Optional</span></label>
+                  <select class="bf-select" id="projectScale" name="projectScale">
+                    <option value="">Choose a rough size</option>
+                    <option value="Small — up to palm-sized">Small — up to palm-sized</option>
+                    <option value="Medium — around hand-sized">Medium — around hand-sized</option>
+                    <option value="Large — larger area">Large — larger area</option>
+                    <option value="Sleeve or multiple areas">Sleeve or multiple areas</option>
+                    <option value="Not sure">Not sure</option>
+                  </select>
+                </div>
               </div>
+
+              <fieldset class="bf-group">
+                <legend>Is there already a tattoo in this area? *</legend>
+                <div class="bf-options" role="radiogroup" aria-label="Existing tattoo in placement">
+                  <div class="bf-option"><input type="radio" name="existingWork" id="ew1" value="No — clear skin" required><label for="ew1">No — clear skin</label></div>
+                  <div class="bf-option"><input type="radio" name="existingWork" id="ew2" value="Existing tattoo"><label for="ew2">Yes — existing tattoo</label></div>
+                  <div class="bf-option"><input type="radio" name="existingWork" id="ew3" value="Cover-up or rework"><label for="ew3">Cover-up / rework</label></div>
+                  <div class="bf-option"><input type="radio" name="existingWork" id="ew4" value="Not sure"><label for="ew4">Not sure</label></div>
+                </div>
+                <div class="bf-conditional" id="existing-details-wrap" hidden>
+                  <label class="bf-label" for="existingWorkDetails">Briefly describe the existing tattoo <span class="bf-optional">Optional</span></label>
+                  <textarea class="bf-textarea" id="existingWorkDetails" name="existingWorkDetails" maxlength="450" placeholder="For example, approximate size, age and whether you want to keep or cover any part of it."></textarea>
+                </div>
+              </fieldset>
+
+              <div class="bf-group">
+                <label class="bf-label" for="description">Describe your idea *</label>
+                <textarea class="bf-textarea" id="description" name="description" required minlength="20" maxlength="2000" placeholder="What would you like the tattoo to show? Include themes, imagery, mood, meaning or any details that matter to you."></textarea>
+                <p class="bf-help">A few sentences are enough. Reference images can be shared later in the conversation.</p>
+              </div>
+            </fieldset>
+
+            <fieldset class="bf-step" data-step="1" hidden>
+              <p class="bf-step-kicker">02 / Planning the project</p>
+              <h2>Let's work out the scope.</h2>
+              <p class="bf-step-intro">These details help me understand the likely time involved and whether the project fits your expectations.</p>
+
+              <fieldset class="bf-group">
+                <legend>How many sessions are you expecting? *</legend>
+                <div class="bf-options" role="radiogroup" aria-label="Expected number of sessions">
+                  <div class="bf-option"><input type="radio" name="sessions" id="ss1" value="single" required><label for="ss1">One session</label></div>
+                  <div class="bf-option"><input type="radio" name="sessions" id="ss2" value="multiple"><label for="ss2">Multiple sessions</label></div>
+                  <div class="bf-option"><input type="radio" name="sessions" id="ss3" value="unsure"><label for="ss3">I'd like your advice</label></div>
+                </div>
+              </fieldset>
+
+              <div class="bf-two">
+                <div class="bf-group">
+                  <label class="bf-label" for="timeframe">When would you like to start? <span class="bf-optional">Optional</span></label>
+                  <select class="bf-select" id="timeframe" name="timeframe">
+                    <option value="">No preference / unsure</option>
+                    <option value="as-soon-as-possible">As soon as practical</option>
+                    <option value="within-1-month">Within 1 month</option>
+                    <option value="1-3-months">1–3 months</option>
+                    <option value="3-6-months">3–6 months</option>
+                    <option value="flexible">Flexible</option>
+                  </select>
+                </div>
+                <div class="bf-group">
+                  <label class="bf-label" for="budget">Approximate total budget <span class="bf-optional">Optional</span></label>
+                  <select class="bf-select" id="budget" name="budgetRange">
+                    <option value="">Not sure / prefer not to say</option>
+                    <option value="under-400">Under £400</option>
+                    <option value="400-800">£400–£800</option>
+                    <option value="800-1600">£800–£1,600</option>
+                    <option value="1600-3200">£1,600–£3,200</option>
+                    <option value="3200-plus">£3,200+</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="bf-group">
+                <label class="bf-label" for="referenceLinks">Reference links <span class="bf-optional">Optional</span></label>
+                <textarea class="bf-textarea" id="referenceLinks" name="referenceLinks" maxlength="1000" style="min-height:88px" placeholder="Paste links to Pinterest boards, Instagram posts or other reference images."></textarea>
+                <p class="bf-help">This form accepts links, not image uploads. You can send photographs or reference images after I reply.</p>
+              </div>
+
+              <div class="bf-note"><strong>Price guidance:</strong> Full-day sessions are £400. The final estimate depends on the design, placement and time required. A 50% deposit confirms an agreed booking and is due at least 7 days before the appointment. No payment is taken here.</div>
+            </fieldset>
+
+            <fieldset class="bf-step" data-step="2" hidden>
+              <p class="bf-step-kicker">03 / Your details</p>
+              <h2>Where can I reach you?</h2>
+              <p class="bf-step-intro">I'll review your enquiry and get back to you using your preferred contact method.</p>
+
+              <div class="bf-group">
+                <label class="bf-label" for="fullName">Your full name *</label>
+                <input class="bf-input" id="fullName" name="fullName" required minlength="2" maxlength="120" autocomplete="name" placeholder="Full name">
+              </div>
+              <div class="bf-group">
+                <label class="bf-label" for="email">Email address *</label>
+                <input class="bf-input" type="email" id="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+              </div>
+              <div class="bf-two">
+                <div class="bf-group">
+                  <label class="bf-label" for="phone">Phone number <span class="bf-optional">Optional</span></label>
+                  <input class="bf-input" type="tel" id="phone" name="phone" maxlength="45" autocomplete="tel" placeholder="Your phone number">
+                </div>
+                <div class="bf-group">
+                  <label class="bf-label" for="instagram">Instagram handle <span class="bf-optional">Optional</span></label>
+                  <input class="bf-input" type="text" id="instagram" name="instagram" maxlength="100" placeholder="@username">
+                </div>
+              </div>
+              <div class="bf-group">
+                <label class="bf-label" for="preferredContact">How would you prefer me to reply? *</label>
+                <select class="bf-select" id="preferredContact" name="preferredContact" required>
+                  <option value="email">Email</option>
+                  <option value="phone">Phone</option>
+                  <option value="instagram">Instagram</option>
+                </select>
+                <p class="bf-help" id="contact-hint">Choose email, or enter a phone number / Instagram handle above if you prefer those methods.</p>
+              </div>
+
+              <div class="bf-consents">
+                <label class="bf-consent"><input type="checkbox" name="ageConfirmed" required><span>I confirm I am 18 years of age or older. *</span></label>
+                <label class="bf-consent"><input type="checkbox" name="privacyAccepted" required><span>I understand my information will be used to review and respond to this enquiry, as explained in the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>. *</span></label>
+                <label class="bf-consent"><input type="checkbox" name="marketingConsent"><span>I'd like to receive occasional studio updates and future availability. <em>(Optional)</em></span></label>
+              </div>
+            </fieldset>
+
+            <div class="bf-actions">
+              <button type="button" class="bf-button bf-back" id="back" hidden>← Back</button>
+              <span id="back-space" aria-hidden="true"></span>
+              <button type="button" class="bf-button" id="next">Continue <span aria-hidden="true">→</span></button>
+              <button type="submit" class="bf-button" id="submit" hidden>Send project enquiry <span aria-hidden="true">↗</span></button>
             </div>
-            <div class="two">
-              <div class="group"><label class="field-label" for="timeframe">When would you like to start?</label><select class="field" id="timeframe" name="timeframe"><option value="">Select an approximate time</option><option value="as-soon-as-possible">As soon as practical</option><option value="within-1-month">Within a month</option><option value="1-3-months">1–3 months</option><option value="3-6-months">3–6 months</option><option value="flexible">I'm flexible</option></select></div>
-              <div class="group"><label class="field-label" for="budget">Approximate project budget</label><select class="field" id="budget" name="budgetRange"><option value="">Prefer not to say / unsure</option><option value="400-800">£400–£800</option><option value="800-1600">£800–£1,600</option><option value="1600-3200">£1,600–£3,200</option><option value="3200-plus">£3,200+</option></select></div>
-            </div>
-            <div class="group"><label class="field-label" for="referenceLinks">Reference links <small>(optional)</small></label><textarea class="field" id="referenceLinks" name="referenceLinks" maxlength="1000" style="min-height:86px" placeholder="Pinterest boards, Instagram posts, or links to imagery you like"></textarea><p class="hint">You can also share images by email after we discuss your enquiry.</p></div>
-            <p class="hint" style="border-left:2px solid #bba285;padding-left:14px">Full-day sessions are £400. A 50% deposit is required to confirm a booking, paid at least 7 days before the appointment to allow for design preparation. Submitting this enquiry does not reserve a date.</p>
-          </fieldset>
-          <fieldset data-step="2" hidden>
-            <legend class="sr-only">Your contact details</legend>
-            <p class="stage-kicker">03 / The conversation</p>
-            <h2 class="step-title">Let's talk about it.</h2>
-            <p class="step-copy">Leave your details and I'll review your project. This is an enquiry, not a confirmed appointment.</p>
-            <div class="group"><label class="field-label" for="fullName">Your full name *</label><input class="field" id="fullName" name="fullName" required autocomplete="name" minlength="2" maxlength="120" placeholder="Your name"></div>
-            <div class="group"><label class="field-label" for="email">Email address *</label><input class="field" type="email" id="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></div>
-            <div class="two">
-              <div class="group"><label class="field-label" for="phone">Phone <small>(optional)</small></label><input class="field" type="tel" id="phone" name="phone" maxlength="45" autocomplete="tel" placeholder="Your phone number"></div>
-              <div class="group"><label class="field-label" for="instagram">Instagram <small>(optional)</small></label><input class="field" id="instagram" name="instagram" maxlength="100" placeholder="@username"></div>
-            </div>
-            <div class="group"><label class="field-label" for="preferredContact">Preferred way to contact you *</label><select class="field" id="preferredContact" name="preferredContact" required><option value="email">Email</option><option value="phone">Phone</option><option value="instagram">Instagram</option></select><p class="hint" id="contact-hint">Please provide a phone number or Instagram handle if you choose it above.</p></div>
-            <label class="consent"><input type="checkbox" name="ageConfirmed" required><span>I confirm I am 18 years of age or older. *</span></label>
-            <label class="consent"><input type="checkbox" name="privacyAccepted" required><span>I understand my details will be used to review and respond to my enquiry, as explained in the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>. *</span></label>
-            <label class="consent"><input type="checkbox" name="marketingConsent"><span>I'd also like to hear about occasional available sessions and studio updates. <em>(Optional)</em></span></label>
-          </fieldset>
-          <div class="form-foot">
-            <div class="form-actions">
-              <button class="btn btn-back" type="button" id="back" hidden>← Back</button>
-              <span id="back-placeholder" aria-hidden="true"></span>
-              <button class="btn btn-main" type="button" id="next">Continue <span aria-hidden="true">→</span></button>
-              <button class="btn btn-main" type="submit" id="submit" hidden>Send enquiry <span aria-hidden="true">→</span></button>
-            </div>
-            <p class="submit-status" id="status" role="alert" aria-live="polite"></p>
-            <div class="micro"><span>Private studio · South London</span><span>Prefer email? <a href="mailto:dontdoadan@icloud.com?subject=Tattoo%20Enquiry">Contact the studio directly</a></span></div>
-          </div>
-        </form>
-      </div>
-      <div class="success" id="success" hidden tabindex="-1" role="status" aria-live="polite">
-        <div class="success-mark" aria-hidden="true">✓</div>
-        <p class="stage-kicker">Your enquiry has been received</p>
-        <h2>Every great piece<br>starts somewhere.</h2>
-        <p>Thank you for sharing your idea. Your enquiry has been saved and will be reviewed. If the project is a good fit, I'll get in touch using your preferred contact method to discuss next steps.</p>
-        <div class="details"><strong>What happens next?</strong><br>We'll discuss the concept, scope and potential dates. Any appointment will only be confirmed once the deposit has been paid.</div>
-        <a class="btn btn-main" href="/" style="text-decoration:none;max-width:250px">Return to the studio ↗</a>
-      </div>
-    </section>
+            <p class="bf-status" id="status" role="alert" aria-live="polite"></p>
+            <p class="bf-legal">Submitting this form does not reserve an appointment or create a payment obligation. I'll contact you to discuss the next steps.</p>
+          </form>
+        </div>
+
+        <div class="bf-success" id="success" hidden tabindex="-1" role="status" aria-live="polite">
+          <div class="bf-success-mark" aria-hidden="true">✓</div>
+          <p class="bf-step-kicker">Enquiry received</p>
+          <h2>Thank you for sharing your idea.</h2>
+          <p>Your project enquiry has been submitted. I'll review the details and contact you using your preferred method if the project is a good fit.</p>
+          <div class="bf-success-next"><strong>What happens next?</strong><br>We'll discuss the concept, scope, likely sessions and potential dates. Any appointment is agreed separately and is only confirmed once the deposit has been received.</div>
+          <a class="bf-button" href="/" style="text-decoration:none">Return to the studio ↗</a>
+        </div>
+      </section>
+    </div>
   </main>
+
+  <footer class="bf-footer"><span>© 2027 Daniel Hughes Tattoos · Private appointments · South London</span><span><a href="/privacy.html">Privacy notice</a> · <a href="mailto:dontdoadan@icloud.com">Email the studio</a></span></footer>
+
   <script>
     (() => {
-      'use strict';
-      const ENDPOINT = 'https://ukaxsqwnkoqbbsufpzga.supabase.co/functions/v1/tattoo-enquiry-intake';
-      const form = document.getElementById('enquiry-form');
-      const stages = [...form.querySelectorAll('fieldset[data-step]')];
-      const bars = [...document.querySelectorAll('.progress span')];
-      const status = document.getElementById('status');
-      const next = document.getElementById('next');
-      const back = document.getElementById('back');
-      const submit = document.getElementById('submit');
-      let stage = 0, sending = false;
+      "use strict";
+      const ENDPOINT = "https://ukaxsqwnkoqbbsufpzga.supabase.co/functions/v1/tattoo-enquiry-intake";
+      const form = document.getElementById("enquiry-form");
+      const stages = Array.from(form.querySelectorAll(".bf-step[data-step]"));
+      const bars = Array.from(document.querySelectorAll("#progress span"));
+      const progress = document.getElementById("progress");
+      const status = document.getElementById("status");
+      const next = document.getElementById("next");
+      const back = document.getElementById("back");
+      const submit = document.getElementById("submit");
+      const contactMethod = document.getElementById("preferredContact");
+      const existingWrap = document.getElementById("existing-details-wrap");
+      let stage = 0;
+      let sending = false;
       const requestId = crypto.randomUUID();
-      function go(target) {
-        stage = Math.min(2, Math.max(0, target));
-        stages.forEach((section, i) => { section.hidden = i !== stage; });
-        bars.forEach((bar, i) => bar.classList.toggle('active', i <= stage));
-        document.getElementById('stage-number').textContent = 'Step 0' + (stage + 1) + ' / 03';
+
+      function showStage(target) {
+        stage = Math.max(0, Math.min(2, target));
+        stages.forEach((section, index) => { section.hidden = index !== stage; });
+        bars.forEach((bar, index) => { bar.classList.toggle("active", index <= stage); });
+        document.getElementById("step-count").textContent = "Step " + (stage + 1) + " of 3";
+        progress.setAttribute("aria-valuenow", String(stage + 1));
         back.hidden = stage === 0;
-        document.getElementById('back-placeholder').hidden = stage !== 0;
+        document.getElementById("back-space").hidden = stage !== 0;
         next.hidden = stage === 2;
         submit.hidden = stage !== 2;
-        status.textContent = '';
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.getElementById('project-form').scrollIntoView();
-        else document.getElementById('project-form').scrollIntoView({behavior:'smooth',block:'start'});
-        stages[stage].querySelector('.step-title').setAttribute('tabindex','-1');
-        stages[stage].querySelector('.step-title').focus({preventScroll:true});
+        status.textContent = "";
+        status.classList.remove("is-pending");
+        const title = stages[stage].querySelector("h2");
+        title.setAttribute("tabindex", "-1");
+        title.focus({preventScroll:true});
+        document.getElementById("project-form").scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+          block: "start"
+        });
       }
-      function validateCurrent() {
-        const checkedRadioNames = new Set();
-        const inputs = [...stages[stage].querySelectorAll('input,select,textarea')];
-        for (const field of inputs) {
-          if (field.type === 'radio') {
-            if (checkedRadioNames.has(field.name)) continue;
-            checkedRadioNames.add(field.name);
-            if (![...stages[stage].querySelectorAll('input[name="' + field.name + '"]')].some(x => x.checked)) {
-              status.textContent = 'Please choose an option before continuing.';
-              field.focus(); return false;
+
+      function validateCurrentStage() {
+        const checkedGroups = new Set();
+        const fields = Array.from(stages[stage].querySelectorAll("input, select, textarea"));
+        for (const field of fields) {
+          if (field.type === "radio") {
+            if (checkedGroups.has(field.name)) continue;
+            checkedGroups.add(field.name);
+            const selected = stages[stage].querySelector('input[name="' + field.name + '"]:checked');
+            if (!selected) {
+              status.textContent = "Please choose an option before continuing.";
+              field.focus();
+              return false;
             }
           } else if (!field.checkValidity()) {
-            status.textContent = field.validity.valueMissing ? 'Please complete the required fields.' : 'Please check the highlighted field.';
-            field.focus(); field.reportValidity(); return false;
+            status.textContent = field.validity.valueMissing
+              ? "Please complete the required fields."
+              : "Please check the field highlighted above.";
+            field.focus();
+            field.reportValidity();
+            return false;
           }
         }
+
         if (stage === 2) {
-          const method = form.elements.preferredContact.value;
-          const requiredField = method === 'phone' ? form.elements.phone : method === 'instagram' ? form.elements.instagram : null;
-          if (requiredField && !requiredField.value.trim()) {
-            status.textContent = 'Please add your ' + (method === 'phone' ? 'phone number' : 'Instagram handle') + ' or select email.';
-            requiredField.focus(); return false;
+          const method = contactMethod.value;
+          const requiredContact = method === "phone"
+            ? form.elements.phone
+            : method === "instagram" ? form.elements.instagram : null;
+          if (requiredContact && !requiredContact.value.trim()) {
+            status.textContent = "Please enter your " + (method === "phone" ? "phone number" : "Instagram handle") + " or choose email.";
+            requiredContact.focus();
+            return false;
           }
         }
-        status.textContent = '';
+        status.textContent = "";
         return true;
       }
-      next.addEventListener('click', () => { if (validateCurrent()) go(stage + 1); });
-      back.addEventListener('click', () => go(stage - 1));
-      form.addEventListener('keydown', event => {
-        if (event.key === 'Enter' && event.target.tagName !== 'TEXTAREA' && stage < 2) {
-          event.preventDefault(); if (validateCurrent()) go(stage + 1);
+
+      function toggleExistingDetails() {
+        const selected = form.querySelector('input[name="existingWork"]:checked');
+        const show = !!selected && (selected.value === "Existing tattoo" || selected.value === "Cover-up or rework");
+        existingWrap.hidden = !show;
+      }
+
+      form.querySelectorAll('input[name="existingWork"]').forEach(input => {
+        input.addEventListener("change", toggleExistingDetails);
+      });
+
+      contactMethod.addEventListener("change", () => {
+        const message = contactMethod.value === "phone"
+          ? "Add your phone number above so I can call or text you."
+          : contactMethod.value === "instagram"
+            ? "Add your Instagram handle above so I can find your account."
+            : "I'll reply to the email address you provided.";
+        document.getElementById("contact-hint").textContent = message;
+      });
+
+      next.addEventListener("click", () => {
+        if (validateCurrentStage()) showStage(stage + 1);
+      });
+      back.addEventListener("click", () => showStage(stage - 1));
+      form.addEventListener("keydown", event => {
+        if (event.key === "Enter" && event.target.tagName !== "TEXTAREA" && stage < 2) {
+          event.preventDefault();
+          if (validateCurrentStage()) showStage(stage + 1);
         }
       });
-      form.addEventListener('submit', async event => {
+
+      form.addEventListener("submit", async event => {
         event.preventDefault();
-        if (sending || !validateCurrent()) return;
-        const f = new FormData(form);
-        const query = new URLSearchParams(location.search);
-        const body = {
-          requestId, website:f.get('website'), fullName:f.get('fullName'), email:f.get('email'),
-          phone:f.get('phone'), instagram:f.get('instagram'), preferredContact:f.get('preferredContact'),
-          projectType:f.get('projectType'), placement:f.get('placement'), sessions:f.get('sessions'),
-          description:f.get('description'), referenceLinks:f.get('referenceLinks'),
-          budgetRange:f.get('budgetRange'), timeframe:f.get('timeframe'),
-          ageConfirmed:f.get('ageConfirmed') === 'on',
-          privacyAccepted:f.get('privacyAccepted') === 'on',
-          marketingConsent:f.get('marketingConsent') === 'on',
-          sourcePage:location.pathname,
-          utm:{source:query.get('utm_source') || '',medium:query.get('utm_medium') || '',campaign:query.get('utm_campaign') || ''}
+        if (sending || !validateCurrentStage()) return;
+
+        const data = new FormData(form);
+        const query = new URLSearchParams(window.location.search);
+        const existingWork = data.get("existingWork") || "Not specified";
+        const briefParts = [
+          "Approximate size: " + (data.get("projectScale") || "Not specified"),
+          "Existing tattoo in area: " + existingWork,
+          data.get("existingWorkDetails") ? "Existing tattoo details: " + data.get("existingWorkDetails") : "",
+          "Project idea: " + data.get("description")
+        ].filter(Boolean);
+        const combinedDescription = briefParts.join("\n\n").slice(0, 3000);
+
+        const payload = {
+          requestId,
+          website: data.get("website"),
+          fullName: data.get("fullName"),
+          email: data.get("email"),
+          phone: data.get("phone"),
+          instagram: data.get("instagram"),
+          preferredContact: data.get("preferredContact"),
+          projectType: data.get("projectType"),
+          placement: data.get("placement"),
+          sessions: data.get("sessions"),
+          description: combinedDescription,
+          referenceLinks: data.get("referenceLinks"),
+          budgetRange: data.get("budgetRange"),
+          timeframe: data.get("timeframe"),
+          ageConfirmed: data.get("ageConfirmed") === "on",
+          privacyAccepted: data.get("privacyAccepted") === "on",
+          marketingConsent: data.get("marketingConsent") === "on",
+          sourcePage: window.location.pathname,
+          utm: {
+            source: query.get("utm_source") || "",
+            medium: query.get("utm_medium") || "",
+            campaign: query.get("utm_campaign") || ""
+          }
         };
+
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 15000);
-        sending = true; submit.disabled = true; submit.textContent = 'Submitting…';
-        status.textContent = 'Saving your enquiry securely…';
+        const timeout = window.setTimeout(() => controller.abort(), 15000);
+        sending = true;
+        submit.disabled = true;
+        submit.textContent = "Submitting…";
+        status.classList.add("is-pending");
+        status.textContent = "Sending your enquiry securely…";
+
         try {
           const response = await fetch(ENDPOINT, {
-            method:'POST', headers:{'Content-Type':'application/json'},body:JSON.stringify(body),
-            signal:controller.signal,credentials:'omit',mode:'cors'
+            method: "POST",
+            headers: {"Content-Type":"application/json"},
+            body: JSON.stringify(payload),
+            credentials: "omit",
+            mode: "cors",
+            signal: controller.signal
           });
           const result = await response.json().catch(() => ({}));
-          if (!response.ok || result.ok !== true) throw new Error(result.error || 'Unable to save your enquiry.');
-          document.getElementById('form-shell').hidden = true;
-          form.reset();
-          document.getElementById('success').hidden = false;
-          document.getElementById('success').focus();
-          document.title = 'Enquiry received — Daniel Hughes Tattoos';
+          if (!response.ok || result.ok !== true) {
+            throw new Error(result.error || "Your enquiry could not be submitted. Please try again.");
+          }
+          document.getElementById("form-shell").hidden = true;
+          document.getElementById("success").hidden = false;
+          document.getElementById("success").focus();
+          document.title = "Enquiry received — Daniel Hughes Tattoos";
         } catch (error) {
-          status.textContent = error.name === 'AbortError'
-            ? 'The connection timed out. Please try again; your enquiry may already have been saved.'
-            : (error.message || 'Something went wrong. Please try again or contact the studio by email.');
+          status.classList.remove("is-pending");
+          status.textContent = error.name === "AbortError"
+            ? "The connection timed out. Please try again. Your enquiry may already have been saved, so avoid submitting it more than once."
+            : (error.message || "Something went wrong. Please try again or email the studio.");
         } finally {
-          clearTimeout(timer);sending = false;submit.disabled = false;submit.innerHTML = 'Send enquiry <span aria-hidden="true">→</span>';
+          window.clearTimeout(timeout);
+          sending = false;
+          submit.disabled = false;
+          submit.innerHTML = 'Send project enquiry <span aria-hidden="true">↗</span>';
         }
-      });
-      // Only show a dynamic hint; labels already explain the preferred-contact requirement.
-      document.getElementById('preferredContact').addEventListener('change', event => {
-        document.getElementById('contact-hint').textContent = event.target.value === 'email'
-          ? 'I will reply to the email address above.'
-          : 'Please enter your ' + (event.target.value === 'phone' ? 'phone number' : 'Instagram handle') + ' above.';
       });
     })();
   </script>
