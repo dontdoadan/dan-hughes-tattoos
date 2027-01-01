@@ -1,105 +1,174 @@
-<!doctype html>
-<html lang="en-GB">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090a0b">
-  <meta name="description" content="Tell Daniel Hughes about your custom black and grey realism tattoo project. Private appointments in South London.">
+  <meta name="theme-color" content="#0c0c0c">
+  <meta name="description" content="Start a custom tattoo project enquiry with Daniel Hughes. Private appointments in South London.">
   <link rel="canonical" href="https://danhughestattoos.co.uk/enquire.html">
-  <title>Start Your Tattoo Project — Daniel Hughes Tattoos</title>
+  <meta property="og:title" content="Start a Tattoo Project | Daniel Hughes Tattoos">
+  <meta property="og:description" content="Tell Daniel about your custom tattoo project. Private appointments in South London.">
+  <title>Start a Tattoo Project | Daniel Hughes Tattoos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="/site.css">
-  <link rel="stylesheet" href="/dark-theme.css">
   <link rel="stylesheet" href="/modular.css">
-  <script src="/site-nav.js" defer></script>
-  <style>
-    .booking-page{--bf-bg:#f4f2ed;--bf-paper:#fffefa;--bf-ink:#171815;--bf-muted:#66665f;--bf-line:#dedbd2;--bf-sage:#e9e5dc;--bf-green:#71866a;--bf-radius:26px;background:var(--bf-bg)!important;color:var(--bf-ink)!important}
-    .booking-page *{box-sizing:border-box}
-    .booking-page .bf-skip{position:fixed;z-index:100;top:-80px;left:16px;padding:12px 18px;border-radius:12px;background:var(--bf-ink);color:white}
-    .booking-page .bf-skip:focus{top:12px}
-    .booking-page .bf-main{width:min(1120px,calc(100% - 48px));margin:48px auto 88px}
-    .booking-page .bf-heading{max-width:760px;margin:0 auto 30px;text-align:center}
-    .booking-page .bf-eyebrow{display:inline-flex;align-items:center;gap:9px;color:#79684f;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    .booking-page .bf-eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#a89579}
-    .booking-page .bf-heading h1{margin:17px 0 13px;font-family:var(--mod-display,Arial,sans-serif);font-size:clamp(38px,5.3vw,62px);line-height:1.04;letter-spacing:-.065em;color:var(--bf-ink)}
-    .booking-page .bf-heading p{max-width:620px;margin:0 auto;color:var(--bf-muted);font-size:15px;line-height:1.75}
-    .booking-page .bf-layout{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.45fr);align-items:start;gap:18px}
-    .booking-page .bf-aside{position:sticky;top:108px;padding:30px;border:1px solid #ded8cc;border-radius:var(--bf-radius);background:var(--bf-sage)}
-    .booking-page .bf-aside h2{margin:0 0 11px;font-size:23px;line-height:1.15;letter-spacing:-.045em;font-weight:850;color:var(--bf-ink)}
-    .booking-page .bf-aside>p{margin:0;color:#5f5c54;font-size:13px;line-height:1.75}
-    .booking-page .bf-process{display:grid;gap:19px;margin:28px 0 26px;padding:0;list-style:none}
-    .booking-page .bf-process li{display:grid;grid-template-columns:31px 1fr;gap:12px;align-items:start}
-    .booking-page .bf-process b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff9ef;color:#77664f;font-size:11px}
-    .booking-page .bf-process strong{display:block;margin:1px 0 4px;font-size:13px;color:#292a25}
-    .booking-page .bf-process span{display:block;color:#66645c;font-size:12px;line-height:1.6}
-    .booking-page .bf-price{padding:17px 18px;border:1px solid #d3cbbd;border-radius:18px;background:rgba(255,255,255,.47)}
-    .booking-page .bf-price strong{display:block;margin-bottom:5px;font-size:12px;color:#393a33}
-    .booking-page .bf-price p{margin:0;color:#625f57;font-size:12px;line-height:1.65}
-    .booking-page .bf-aside-foot{margin:19px 0 0;color:#68665f;font-size:11px;line-height:1.6}
-    .booking-page .bf-card{min-width:0;padding:clamp(23px,3.6vw,42px);border:1px solid var(--bf-line);border-radius:var(--bf-radius);background:var(--bf-paper);box-shadow:0 14px 42px rgba(30,31,25,.045)}
-    .booking-page .bf-card-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:13px}
-    .booking-page .bf-card-head span:first-child{font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#66665e}
-    .booking-page .bf-step-count{font-size:11px;font-weight:800;color:#79684f;white-space:nowrap}
-    .booking-page .bf-progress{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:0 0 30px}
-    .booking-page .bf-progress span{height:4px;border-radius:99px;background:#e5e1d8;transition:background .18s}
-    .booking-page .bf-progress span.active{background:#81715b}
-    .booking-page .bf-step[hidden],.booking-page .bf-success[hidden]{display:none!important}
-    .booking-page .bf-step{border:0;padding:0;margin:0;min-width:0}
-    .booking-page .bf-sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    .booking-page .bf-step-kicker{margin:0 0 12px;color:#816e54;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
-    .booking-page .bf-step h2{margin:0 0 10px;font-size:clamp(28px,3.2vw,39px);line-height:1.1;letter-spacing:-.055em;font-weight:900;color:var(--bf-ink)}
-    .booking-page .bf-step-intro{margin:0 0 25px;color:var(--bf-muted);font-size:13px;line-height:1.7}
-    .booking-page .bf-group{margin:0 0 22px;min-width:0}
-    .booking-page .bf-label,.booking-page .bf-group legend{display:block;margin:0 0 10px;padding:0;color:#44443e;font-size:11px;font-weight:850;letter-spacing:.075em;text-transform:uppercase}
-    .booking-page .bf-optional{margin-left:5px;color:#858178;font-size:10px;font-weight:500;letter-spacing:0;text-transform:none}
-    .booking-page .bf-help{margin:8px 0 0;color:#858178;font-size:11px;line-height:1.6}
-    .booking-page .bf-input,.booking-page .bf-select,.booking-page .bf-textarea{display:block;width:100%;min-height:51px;padding:13px 15px;border:1px solid #dcd8ce;border-radius:13px;background:#fff;color:#252620;font-family:inherit;font-size:13px;line-height:1.55;box-shadow:none}
-    .booking-page .bf-textarea{min-height:128px;resize:vertical}
-    .booking-page .bf-input::placeholder,.booking-page .bf-textarea::placeholder{color:#a09b91}
-    .booking-page .bf-input:focus,.booking-page .bf-select:focus,.booking-page .bf-textarea:focus{outline:0;border-color:#8c795e;box-shadow:0 0 0 3px rgba(140,121,94,.14)}
-    .booking-page .bf-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-    .booking-page .bf-option{position:relative;min-width:0}
-    .booking-page .bf-option input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
-    .booking-page .bf-option label{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:12px 14px;border:1px solid #e0dcd3;border-radius:13px;background:#faf9f5;color:#53534c;font-size:12px;font-weight:650;line-height:1.4;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
-    .booking-page .bf-option label:after{content:"";flex:none;width:15px;height:15px;border:1px solid #c6c0b5;border-radius:50%;background:#fff}
-    .booking-page .bf-option input:checked+label{border-color:#262720;background:#262720;color:#fff}
-    .booking-page .bf-option input:checked+label:after{border:4px solid #262720;background:#d4c4aa;box-shadow:0 0 0 1px #d4c4aa}
-    .booking-page .bf-option input:focus-visible+label{outline:3px solid #8c795e;outline-offset:3px}
-    .booking-page .bf-two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-    .booking-page .bf-conditional{margin-top:12px;padding:15px;border:1px solid #e5dfd4;border-radius:15px;background:#f8f6f1}
-    .booking-page .bf-conditional[hidden]{display:none!important}
-    .booking-page .bf-note{margin:20px 0 0;padding:15px 17px;border-left:3px solid #a18b6e;border-radius:0 13px 13px 0;background:#f1eee7;color:#59564e;font-size:12px;line-height:1.65}
-    .booking-page .bf-note strong{color:#35352f}
-    .booking-page .bf-consents{display:grid;gap:13px;margin-top:21px}
-    .booking-page .bf-consent{display:grid;grid-template-columns:17px 1fr;gap:10px;align-items:start;color:#626158;font-size:11px;line-height:1.65}
-    .booking-page .bf-consent input{width:16px;height:16px;margin:2px 0 0;accent-color:#5c7055}
-    .booking-page .bf-consent a{color:#705b42;text-underline-offset:3px}
-    .booking-page .bf-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:27px;padding-top:21px;border-top:1px solid #e7e2d9}
-    .booking-page .bf-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:51px;padding:0 22px;border:1px solid #252620;border-radius:999px;background:#252620;color:#fff;font-family:inherit;font-size:12px;font-weight:850;cursor:pointer;transition:transform .16s,background .16s}
-    .booking-page .bf-button:hover{transform:translateY(-1px);background:#465440}
-    .booking-page .bf-button:disabled{opacity:.65;cursor:wait;transform:none}
-    .booking-page .bf-back{border:0;background:transparent;color:#5d5a52;padding-inline:3px}
-    .booking-page .bf-back:hover{background:transparent;color:#171815;text-decoration:underline}
-    .booking-page .bf-actions [hidden]{display:none!important}
-    .booking-page .bf-status{min-height:18px;margin:13px 0 0;color:#a34431;font-size:12px;line-height:1.6}
-    .booking-page .bf-status.is-pending{color:#6c6b60}
-    .booking-page .bf-legal{margin:13px 0 0;color:#8b867d;font-size:10px;line-height:1.6}
-    .booking-page .bf-trap{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
-    .booking-page .bf-success{padding:26px 0 12px}
-    .booking-page .bf-success-mark{display:grid;place-items:center;width:56px;height:56px;margin-bottom:27px;border:1px solid #9aab91;border-radius:50%;color:#5f7656;font-size:27px}
-    .booking-page .bf-success h2{margin:0 0 13px;font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-.06em;color:var(--bf-ink)}
-    .booking-page .bf-success p{max-width:530px;color:var(--bf-muted);font-size:13px;line-height:1.8}
-    .booking-page .bf-success-next{margin:22px 0;padding:17px 19px;border:1px solid var(--bf-line);border-radius:16px;background:#f8f6f1;color:#5b5a51;font-size:12px;line-height:1.75}
-    .booking-page .bf-footer{width:min(1120px,calc(100% - 48px));margin:0 auto;padding:22px 0 35px;border-top:1px solid var(--bf-line);display:flex;justify-content:space-between;gap:15px;color:#77756c;font-size:11px}
-    .booking-page .bf-footer a{color:#625640;text-underline-offset:3px}
-    @media(max-width:860px){.booking-page .bf-main{margin-top:32px}.booking-page .bf-layout{grid-template-columns:1fr}.booking-page .bf-aside{position:static;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.booking-page .bf-aside h2{font-size:20px}.booking-page .bf-process{margin:0;gap:12px}.booking-page .bf-price{grid-column:1/-1}.booking-page .bf-aside-foot{grid-column:1/-1;margin-top:-7px}}
-    @media(max-width:600px){.booking-page .bf-main{width:calc(100% - 28px);margin:25px auto 55px}.booking-page .bf-heading{margin-bottom:22px}.booking-page .bf-heading h1{font-size:40px}.booking-page .bf-heading p{font-size:13px}.booking-page .bf-aside{grid-template-columns:1fr;padding:22px;gap:16px}.booking-page .bf-price,.booking-page .bf-aside-foot{grid-column:auto}.booking-page .bf-aside-foot{margin-top:0}.booking-page .bf-card{padding:23px 18px;border-radius:22px}.booking-page .bf-progress{margin-bottom:25px}.booking-page .bf-options{grid-template-columns:1fr 1fr}.booking-page .bf-two{grid-template-columns:1fr;gap:0}.booking-page .bf-step h2{font-size:30px}.booking-page .bf-footer{width:calc(100% - 32px);display:block}.booking-page .bf-footer span{display:block;margin:5px 0}}
-    @media(max-width:390px){.booking-page .bf-options{grid-template-columns:1fr}.booking-page .bf-actions{gap:7px}.booking-page .bf-button{padding:0 15px}.booking-page .bf-button:not(.bf-back){flex:1}}
-    @media(prefers-reduced-motion:reduce){.booking-page *{scroll-behavior:auto!important;transition:none!important}}
-  </style>
   <link rel="stylesheet" href="/dark-premium.css">
+  <link rel="stylesheet" href="/graphite-monochrome.css">
+  <script src="/site-nav.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #0c0c0c;
+      --panel: #141414;
+      --panel-raised: #191919;
+      --field: #101010;
+      --line: #292929;
+      --line-strong: #414141;
+      --text: #f4f2ee;
+      --muted: #a09e99;
+      --subtle: #777570;
+      --accent: #d8d4cc;
+      --accent-ink: #111111;
+      --danger: #f18d82;
+      --success: #a8d6b1;
+      --radius: 18px;
+      --max: 920px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--page); }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 50% -18%, rgba(255,255,255,.075), transparent 40%),
+        var(--page);
+      color: var(--text);
+      font-family: "DM Sans", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea { font: inherit; }
+    button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; }
+
+    .shell { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; padding: 45px 0 60px; }
+
+    .hero { max-width: 760px; margin: 0 auto 34px; text-align: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 17px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .eyebrow::before, .eyebrow::after { width: 22px; height: 1px; background: #595752; content: ""; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 16px; font-family: Manrope, sans-serif; font-size: clamp(36px, 6vw, 58px); font-weight: 600; letter-spacing: -.055em; line-height: 1.08; }
+    .hero-copy { max-width: 600px; margin: 0 auto; color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .hero-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 25px; }
+    .meta-pill { padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; color: #c6c3bd; font-size: 11px; letter-spacing: .045em; }
+
+    .intro-note { display: flex; align-items: flex-start; gap: 14px; margin: 38px 0 22px; padding: 17px 19px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.025); }
+    .intro-icon { display: grid; width: 29px; height: 29px; flex: 0 0 29px; place-items: center; border: 1px solid var(--line-strong); border-radius: 50%; color: var(--accent); font-family: Manrope, sans-serif; font-size: 13px; }
+    .intro-note p { margin: 0; color: var(--muted); font-size: 13px; }
+    .intro-note strong { color: var(--text); font-weight: 600; }
+
+    .section-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 25px 0 16px; }
+    .nav-item { display: flex; align-items: center; gap: 9px; min-width: 0; padding: 12px 13px; border: 1px solid var(--line); border-radius: 12px; background: #111; color: var(--muted); text-decoration: none; transition: border-color .2s ease, background .2s ease, color .2s ease; }
+    .nav-item:hover { border-color: var(--line-strong); color: var(--text); }
+    .nav-number { color: #77756f; font-family: Manrope, sans-serif; font-size: 11px; font-weight: 700; }
+    .nav-text { overflow: hidden; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+
+    form { display: grid; gap: 15px; }
+    .form-section { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(255,255,255,.025), transparent 35%), var(--panel); scroll-margin-top: 20px; }
+    .section-head { display: flex; align-items: flex-start; gap: 16px; padding: 25px 27px 20px; border-bottom: 1px solid var(--line); }
+    .section-index { display: grid; width: 36px; height: 36px; flex: 0 0 36px; place-items: center; border: 1px solid var(--line-strong); border-radius: 50%; color: var(--accent); font-family: Manrope, sans-serif; font-size: 12px; font-weight: 700; }
+    .section-heading h2 { margin: 0 0 3px; font-family: Manrope, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: -.025em; }
+    .section-heading p { margin: 0; color: var(--muted); font-size: 12px; }
+    .section-body { display: grid; gap: 20px; padding: 25px 27px 28px; }
+    .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
+    .field { display: flex; min-width: 0; flex-direction: column; gap: 8px; }
+    .field.full { grid-column: 1 / -1; }
+    label, .group-label { color: #e8e6e1; font-size: 12px; font-weight: 600; letter-spacing: .015em; }
+    .optional { margin-left: 5px; color: var(--subtle); font-size: 10px; font-weight: 400; }
+    .control, select.control, textarea.control {
+      width: 100%; min-height: 49px; padding: 13px 14px; border: 1px solid var(--line-strong); border-radius: 10px; outline: none;
+      background-color: var(--field); color: var(--text); font-size: 13px; transition: border-color .18s ease, box-shadow .18s ease;
+    }
+    .control::placeholder { color: #696762; }
+    .control:focus { border-color: #bcb8af; box-shadow: 0 0 0 3px rgba(216,212,204,.09); }
+    select.control { appearance: none; padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23aaa69e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 15px center; }
+    select.control:invalid { color: #77746e; }
+    select.control option { background: #171717; color: var(--text); }
+    textarea.control { min-height: 132px; resize: vertical; line-height: 1.65; }
+    .hint { margin: -2px 0 0; color: var(--subtle); font-size: 11px; line-height: 1.55; }
+
+    .choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .choice { position: relative; }
+    .choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .choice label { display: flex; align-items: center; min-height: 47px; gap: 10px; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--field); color: #b9b6b0; cursor: pointer; font-size: 12px; font-weight: 500; transition: all .18s ease; }
+    .choice label::before { width: 14px; height: 14px; flex: 0 0 14px; border: 1px solid #66635e; border-radius: 50%; content: ""; }
+    .choice input:checked + label { border-color: #c9c5bc; background: rgba(216,212,204,.07); color: var(--text); }
+    .choice input:checked + label::before { border: 4px solid var(--accent); background: #1a1a1a; }
+    .choice input:focus-visible + label { outline: 2px solid #d8d4cc; outline-offset: 3px; }
+    .check-grid { display: flex; flex-wrap: wrap; gap: 9px; }
+    .check-chip { position: relative; }
+    .check-chip input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .check-chip label { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--field); color: #b9b6b0; cursor: pointer; font-size: 11px; font-weight: 500; }
+    .check-chip label::before { width: 12px; height: 12px; border: 1px solid #66635e; border-radius: 3px; content: ""; }
+    .check-chip input:checked + label { border-color: #aaa69e; color: var(--text); }
+    .check-chip input:checked + label::before { border-color: var(--accent); background: var(--accent); box-shadow: inset 0 0 0 2px #171717; }
+    .check-chip input:focus-visible + label { outline: 2px solid #d8d4cc; outline-offset: 3px; }
+
+    .notice { padding: 16px 17px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.025); }
+    .notice p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .notice strong { color: var(--text); font-weight: 600; }
+    .consent-stack { display: grid; gap: 13px; }
+    .consent { display: flex; align-items: flex-start; gap: 11px; color: #bdbab4; font-size: 12px; line-height: 1.6; }
+    .consent input { width: 16px; height: 16px; flex: 0 0 16px; margin: 2px 0 0; accent-color: #dedad1; }
+    .consent strong { color: var(--text); font-weight: 600; }
+
+    .submit-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 4px; padding: 20px 2px 0; }
+    .submit-copy { max-width: 440px; margin: 0; color: var(--subtle); font-size: 11px; line-height: 1.6; }
+    .submit-button { display: inline-flex; min-height: 54px; align-items: center; justify-content: center; gap: 12px; padding: 0 24px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink); cursor: pointer; font-size: 12px; font-weight: 800; letter-spacing: .035em; transition: transform .18s ease, opacity .18s ease, background .18s ease; }
+    .submit-button:hover { transform: translateY(-1px); background: #f0ede6; }
+    .submit-button:disabled { cursor: wait; opacity: .62; transform: none; }
+    .button-arrow { font-size: 17px; line-height: 1; }
+    .status { display: none; margin-top: 20px; padding: 18px 20px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--panel-raised); }
+    .status.show { display: block; }
+    .status.success { border-color: rgba(168,214,177,.45); }
+    .status.error { border-color: rgba(241,141,130,.5); }
+    .status h3 { margin: 0 0 5px; font-family: Manrope, sans-serif; font-size: 16px; }
+    .status p { margin: 0; color: var(--muted); font-size: 12px; }
+    .status .reference { display: inline-block; margin-top: 10px; color: var(--success); font-family: Manrope, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: .08em; }
+    .footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--subtle); font-size: 10px; letter-spacing: .06em; }
+    .footer a { color: #d8d4cc; text-underline-offset: 3px; }
+
+    /* Honeypot field: present in the DOM for bots but not visible to people. */
+    .bot-field { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
+
+    @media (max-width: 680px) {
+      .shell { width: min(100% - 28px, var(--max)); padding-top: 22px; }
+      .hero { margin-bottom: 26px; }
+      .hero-copy { font-size: 14px; }
+      .intro-note { margin-top: 28px; }
+      .section-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-head { padding: 21px 19px 17px; }
+      .section-body { padding: 20px 19px 22px; }
+      .field-grid { grid-template-columns: 1fr; gap: 16px; }
+      .field.full { grid-column: auto; }
+      .choice-grid { grid-template-columns: 1fr; }
+      .submit-row { align-items: stretch; flex-direction: column; }
+      .submit-button { width: 100%; }
+      .footer { flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
-<body class="enquiry-page booking-page">
-  <a class="bf-skip" href="#project-form">Skip to the enquiry form</a>
+<body class="booking-page public-booking-page">
   <header class="global-header">
     <div class="site-wrap global-header-inner">
       <a class="global-wordmark" href="/" aria-label="Daniel Hughes Tattoos, home"><span>Daniel Hughes</span><span>Tattoos</span></a>
@@ -110,359 +179,377 @@
       <details class="mobile-navigation">
         <summary aria-label="Open navigation menu">Menu <span class="menu-lines" aria-hidden="true"></span></summary>
         <nav class="mobile-navigation-panel" aria-label="Mobile navigation">
-          <a href="/">Home</a><a href="/#work">The work</a><a href="/#approach">The approach</a><a href="/#studio">The studio</a><a href="/enquire.html" aria-current="page">Project enquiry ↗</a>
+          <a href="/">Home</a><a href="/#work">The work</a><a href="/#approach">The approach</a><a href="/#studio">The studio</a><a href="/aftercare/">Aftercare</a><a href="/enquire.html" aria-current="page">Project enquiry ↗</a>
         </nav>
       </details>
     </div>
   </header>
+  <main class="shell">
 
-  <main class="bf-main">
-    <div class="bf-heading">
-      <span class="bf-eyebrow">Private commissions · South London · 18+</span>
-      <h1>Tell me what you have in mind.</h1>
-      <p>A few details will help me understand your idea, the scale of the work and whether it is the right fit. You do not need a finished design to enquire.</p>
+    <section class="hero" id="top">
+      <div class="eyebrow">Tattoo enquiry</div>
+      <h1>Let's plan something<br>worth wearing.</h1>
+      <p class="hero-copy">Tell me a little about the tattoo you're considering. The more I understand your idea, the better I can assess the project and come back to you with the right next steps.</p>
+      <div class="hero-meta">
+        <span class="meta-pill">Custom tattoo work</span>
+        <span class="meta-pill">Private studio</span>
+        <span class="meta-pill">Approx. 4 minutes</span>
+      </div>
+    </section>
+
+    <div class="intro-note">
+      <div class="intro-icon" aria-hidden="true">i</div>
+      <p><strong>A quick note before you start.</strong> This form is an initial enquiry, not a confirmed appointment. I'll review the details and get back to you to discuss suitability, design direction, pricing and availability. Please include reference links where you have them.</p>
     </div>
 
-    <div class="bf-layout">
-      <aside class="bf-aside" aria-label="What happens after your enquiry">
-        <div>
-          <h2>What happens next?</h2>
-          <p>This is the first conversation, not a commitment to book. I review each project personally.</p>
+    <nav class="section-nav" aria-label="Form sections">
+      <a class="nav-item" href="#about"><span class="nav-number">01</span><span class="nav-text">Your details</span></a>
+      <a class="nav-item" href="#project"><span class="nav-number">02</span><span class="nav-text">The tattoo</span></a>
+      <a class="nav-item" href="#planning"><span class="nav-number">03</span><span class="nav-text">Planning</span></a>
+      <a class="nav-item" href="#final-details"><span class="nav-number">04</span><span class="nav-text">Final details</span></a>
+    </nav>
+
+    <form id="bookingForm" novalidate>
+      <div class="bot-field" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <section class="form-section" id="about">
+        <div class="section-head">
+          <div class="section-index">01</div>
+          <div class="section-heading">
+            <h2>Your details</h2>
+            <p>How can I get in touch with you?</p>
+          </div>
         </div>
-        <ol class="bf-process">
-          <li><b>01</b><div><strong>I review your idea</strong><span>I look at the concept, placement and scope.</span></div></li>
-          <li><b>02</b><div><strong>We discuss the details</strong><span>We work through the design direction, likely sessions and price.</span></div></li>
-          <li><b>03</b><div><strong>We agree a booking</strong><span>Dates are confirmed separately once the deposit is received.</span></div></li>
-        </ol>
-        <div class="bf-price">
-          <strong>Session and deposit guide</strong>
-          <p>Full-day sessions are £400. A 50% deposit is required to confirm an agreed appointment, paid at least 7 days beforehand. No payment is taken through this enquiry form.</p>
-        </div>
-        <p class="bf-aside-foot">Please do not include medical or other sensitive personal information in your project description.</p>
-      </aside>
-
-      <section class="bf-card" id="project-form" aria-label="Tattoo project enquiry">
-        <div id="form-shell">
-          <div class="bf-card-head"><span>Custom tattoo enquiry</span><span class="bf-step-count" id="step-count">Step 1 of 3</span></div>
-          <div class="bf-progress" id="progress" role="progressbar" aria-label="Enquiry progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><span class="active"></span><span></span><span></span></div>
-
-          <form id="enquiry-form" novalidate>
-            <div class="bf-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-
-            <fieldset class="bf-step" data-step="0">
-              <legend class="bf-sr-only">Your tattoo idea</legend>
-              <p class="bf-step-kicker">01 / Your idea</p>
-              <h2>What are we creating?</h2>
-              <p class="bf-step-intro">Start with the project type, placement and the main idea. We can develop the finer details together.</p>
-
-              <div class="bf-group">
-                <div class="bf-label" id="project-type-label">What type of tattoo are you considering? *</div>
-                <div class="bf-options" role="radiogroup" aria-labelledby="project-type-label">
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt1" value="full-sleeve" required><label for="pt1">Full sleeve</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt2" value="half-sleeve"><label for="pt2">Half sleeve</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt3" value="leg-sleeve"><label for="pt3">Leg sleeve</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt4" value="back-piece"><label for="pt4">Back piece</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt5" value="chest-piece"><label for="pt5">Chest piece</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt6" value="other-large-scale"><label for="pt6">Other large-scale</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt7" value="smaller-piece"><label for="pt7">Smaller piece</label></div>
-                  <div class="bf-option"><input type="radio" name="projectType" id="pt8" value="unsure"><label for="pt8">I'm not sure yet</label></div>
-                </div>
-              </div>
-
-              <div class="bf-two">
-                <div class="bf-group">
-                  <label class="bf-label" for="placement">Where on the body? *</label>
-                  <input class="bf-input" id="placement" name="placement" required minlength="2" maxlength="120" placeholder="e.g. Outer forearm, full arm">
-                </div>
-                <div class="bf-group">
-                  <label class="bf-label" for="projectScale">Approximate size <span class="bf-optional">Optional</span></label>
-                  <select class="bf-select" id="projectScale" name="projectScale">
-                    <option value="">Choose a rough size</option>
-                    <option value="Small — up to palm-sized">Small — up to palm-sized</option>
-                    <option value="Medium — around hand-sized">Medium — around hand-sized</option>
-                    <option value="Large — larger area">Large — larger area</option>
-                    <option value="Sleeve or multiple areas">Sleeve or multiple areas</option>
-                    <option value="Not sure">Not sure</option>
-                  </select>
-                </div>
-              </div>
-
-              <fieldset class="bf-group">
-                <legend>Is there already a tattoo in this area? *</legend>
-                <div class="bf-options" role="radiogroup" aria-label="Existing tattoo in placement">
-                  <div class="bf-option"><input type="radio" name="existingWork" id="ew1" value="No — clear skin" required><label for="ew1">No — clear skin</label></div>
-                  <div class="bf-option"><input type="radio" name="existingWork" id="ew2" value="Existing tattoo"><label for="ew2">Yes — existing tattoo</label></div>
-                  <div class="bf-option"><input type="radio" name="existingWork" id="ew3" value="Cover-up or rework"><label for="ew3">Cover-up / rework</label></div>
-                  <div class="bf-option"><input type="radio" name="existingWork" id="ew4" value="Not sure"><label for="ew4">Not sure</label></div>
-                </div>
-                <div class="bf-conditional" id="existing-details-wrap" hidden>
-                  <label class="bf-label" for="existingWorkDetails">Briefly describe the existing tattoo <span class="bf-optional">Optional</span></label>
-                  <textarea class="bf-textarea" id="existingWorkDetails" name="existingWorkDetails" maxlength="450" placeholder="For example, approximate size, age and whether you want to keep or cover any part of it."></textarea>
-                </div>
-              </fieldset>
-
-              <div class="bf-group">
-                <label class="bf-label" for="description">Describe your idea *</label>
-                <textarea class="bf-textarea" id="description" name="description" required minlength="20" maxlength="2000" placeholder="What would you like the tattoo to show? Include themes, imagery, mood, meaning or any details that matter to you."></textarea>
-                <p class="bf-help">A few sentences are enough. Reference images can be shared later in the conversation.</p>
-              </div>
-            </fieldset>
-
-            <fieldset class="bf-step" data-step="1" hidden>
-              <legend class="bf-sr-only">Planning the project</legend>
-              <p class="bf-step-kicker">02 / Planning the project</p>
-              <h2>Let's work out the scope.</h2>
-              <p class="bf-step-intro">These details help me understand the likely time involved and whether the project fits your expectations.</p>
-
-              <fieldset class="bf-group">
-                <legend>How many sessions are you expecting? *</legend>
-                <div class="bf-options" role="radiogroup" aria-label="Expected number of sessions">
-                  <div class="bf-option"><input type="radio" name="sessions" id="ss1" value="single" required><label for="ss1">One session</label></div>
-                  <div class="bf-option"><input type="radio" name="sessions" id="ss2" value="multiple"><label for="ss2">Multiple sessions</label></div>
-                  <div class="bf-option"><input type="radio" name="sessions" id="ss3" value="unsure"><label for="ss3">I'd like your advice</label></div>
-                </div>
-              </fieldset>
-
-              <div class="bf-two">
-                <div class="bf-group">
-                  <label class="bf-label" for="timeframe">When would you like to start? <span class="bf-optional">Optional</span></label>
-                  <select class="bf-select" id="timeframe" name="timeframe">
-                    <option value="">No preference / unsure</option>
-                    <option value="as-soon-as-possible">As soon as practical</option>
-                    <option value="within-1-month">Within 1 month</option>
-                    <option value="1-3-months">1–3 months</option>
-                    <option value="3-6-months">3–6 months</option>
-                    <option value="flexible">Flexible</option>
-                  </select>
-                </div>
-                <div class="bf-group">
-                  <label class="bf-label" for="budget">Approximate total budget <span class="bf-optional">Optional</span></label>
-                  <select class="bf-select" id="budget" name="budgetRange">
-                    <option value="">Not sure / prefer not to say</option>
-                    <option value="under-400">Under £400</option>
-                    <option value="400-800">£400–£800</option>
-                    <option value="800-1600">£800–£1,600</option>
-                    <option value="1600-3200">£1,600–£3,200</option>
-                    <option value="3200-plus">£3,200+</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="bf-group">
-                <label class="bf-label" for="referenceLinks">Reference links <span class="bf-optional">Optional</span></label>
-                <textarea class="bf-textarea" id="referenceLinks" name="referenceLinks" maxlength="1000" style="min-height:88px" placeholder="Paste links to Pinterest boards, Instagram posts or other reference images."></textarea>
-                <p class="bf-help">This form accepts links, not image uploads. You can send photographs or reference images after I reply.</p>
-              </div>
-
-              <div class="bf-note"><strong>Price guidance:</strong> Full-day sessions are £400. The final estimate depends on the design, placement and time required. A 50% deposit confirms an agreed booking and is due at least 7 days before the appointment. No payment is taken here.</div>
-            </fieldset>
-
-            <fieldset class="bf-step" data-step="2" hidden>
-              <legend class="bf-sr-only">Your contact details</legend>
-              <p class="bf-step-kicker">03 / Your details</p>
-              <h2>Where can I reach you?</h2>
-              <p class="bf-step-intro">I'll review your enquiry and get back to you using your preferred contact method.</p>
-
-              <div class="bf-group">
-                <label class="bf-label" for="fullName">Your full name *</label>
-                <input class="bf-input" id="fullName" name="fullName" required minlength="2" maxlength="120" autocomplete="name" placeholder="Full name">
-              </div>
-              <div class="bf-group">
-                <label class="bf-label" for="email">Email address *</label>
-                <input class="bf-input" type="email" id="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
-              </div>
-              <div class="bf-two">
-                <div class="bf-group">
-                  <label class="bf-label" for="phone">Phone number <span class="bf-optional">Optional</span></label>
-                  <input class="bf-input" type="tel" id="phone" name="phone" maxlength="45" autocomplete="tel" placeholder="Your phone number">
-                </div>
-                <div class="bf-group">
-                  <label class="bf-label" for="instagram">Instagram handle <span class="bf-optional">Optional</span></label>
-                  <input class="bf-input" type="text" id="instagram" name="instagram" maxlength="100" placeholder="@username">
-                </div>
-              </div>
-              <div class="bf-group">
-                <label class="bf-label" for="preferredContact">How would you prefer me to reply? *</label>
-                <select class="bf-select" id="preferredContact" name="preferredContact" required>
-                  <option value="email">Email</option>
-                  <option value="phone">Phone</option>
-                  <option value="instagram">Instagram</option>
-                </select>
-                <p class="bf-help" id="contact-hint">Choose email, or enter a phone number / Instagram handle above if you prefer those methods.</p>
-              </div>
-
-              <div class="bf-consents">
-                <label class="bf-consent"><input type="checkbox" name="ageConfirmed" required><span>I confirm I am 18 years of age or older. *</span></label>
-                <label class="bf-consent"><input type="checkbox" name="privacyAccepted" required><span>I understand my information will be used to review and respond to this enquiry, as explained in the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>. *</span></label>
-                <label class="bf-consent"><input type="checkbox" name="marketingConsent"><span>I'd like to receive occasional studio updates and future availability. <em>(Optional)</em></span></label>
-              </div>
-            </fieldset>
-
-            <div class="bf-actions">
-              <button type="button" class="bf-button bf-back" id="back" hidden>← Back</button>
-              <span id="back-space" aria-hidden="true"></span>
-              <button type="button" class="bf-button" id="next">Continue <span aria-hidden="true">→</span></button>
-              <button type="submit" class="bf-button" id="submit" hidden>Send project enquiry <span aria-hidden="true">↗</span></button>
+        <div class="section-body">
+          <div class="field-grid">
+            <div class="field">
+              <label for="firstName">First name *</label>
+              <input class="control" id="firstName" name="firstName" type="text" autocomplete="given-name" maxlength="60" placeholder="First name" required>
             </div>
-            <p class="bf-status" id="status" role="alert" aria-live="polite"></p>
-            <p class="bf-legal">Submitting this form does not reserve an appointment or create a payment obligation. I'll contact you to discuss the next steps.</p>
-          </form>
-        </div>
-
-        <div class="bf-success" id="success" hidden tabindex="-1" role="status" aria-live="polite">
-          <div class="bf-success-mark" aria-hidden="true">✓</div>
-          <p class="bf-step-kicker">Enquiry received</p>
-          <h2>Thank you for sharing your idea.</h2>
-          <p>Your project enquiry has been submitted. I'll review the details and contact you using your preferred method if the project is a good fit.</p>
-          <div class="bf-success-next"><strong>What happens next?</strong><br>We'll discuss the concept, scope, likely sessions and potential dates. Any appointment is agreed separately and is only confirmed once the deposit has been received.</div>
-          <a class="bf-button" href="/" style="text-decoration:none">Return to the studio ↗</a>
+            <div class="field">
+              <label for="lastName">Last name *</label>
+              <input class="control" id="lastName" name="lastName" type="text" autocomplete="family-name" maxlength="60" placeholder="Last name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email address *</label>
+              <input class="control" id="email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="phone">Mobile number <span class="optional">Optional</span></label>
+              <input class="control" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="35" placeholder="Your contact number">
+            </div>
+            <div class="field">
+              <label for="instagram">Instagram handle <span class="optional">Optional</span></label>
+              <input class="control" id="instagram" name="instagram" type="text" maxlength="100" placeholder="@username">
+            </div>
+            <div class="field">
+              <label for="contactPreference">Preferred contact method</label>
+              <select class="control" id="contactPreference" name="contactPreference">
+                <option value="email" selected>Email</option>
+                <option value="phone">Phone / text / WhatsApp</option>
+                <option value="instagram">Instagram</option>
+              </select>
+            </div>
+          </div>
         </div>
       </section>
-    </div>
-  </main>
 
-  <footer class="bf-footer"><span>© 2027 Daniel Hughes Tattoos · Private appointments · South London</span><span><a href="/privacy.html">Privacy notice</a> · <a href="mailto:dontdoadan@icloud.com">Email the studio</a></span></footer>
+      <section class="form-section" id="project">
+        <div class="section-head">
+          <div class="section-index">02</div>
+          <div class="section-heading">
+            <h2>The tattoo</h2>
+            <p>Give me an outline of the project and the result you're looking for.</p>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="field">
+            <span class="group-label">What scale of tattoo are you considering? *</span>
+            <div class="choice-grid">
+              <div class="choice"><input id="project-full" name="projectType" type="radio" value="full-sleeve" required><label for="project-full">Full sleeve</label></div>
+              <div class="choice"><input id="project-half" name="projectType" type="radio" value="half-sleeve"><label for="project-half">Half sleeve</label></div>
+              <div class="choice"><input id="project-leg" name="projectType" type="radio" value="leg-sleeve"><label for="project-leg">Leg sleeve</label></div>
+              <div class="choice"><input id="project-back" name="projectType" type="radio" value="back-piece"><label for="project-back">Back piece</label></div>
+              <div class="choice"><input id="project-chest" name="projectType" type="radio" value="chest-piece"><label for="project-chest">Chest piece</label></div>
+              <div class="choice"><input id="project-large" name="projectType" type="radio" value="other-large-scale"><label for="project-large">Other large-scale</label></div>
+              <div class="choice"><input id="project-small" name="projectType" type="radio" value="smaller-piece"><label for="project-small">Smaller piece</label></div>
+              <div class="choice"><input id="project-unsure" name="projectType" type="radio" value="unsure"><label for="project-unsure">I'm not sure yet</label></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="group-label">Is this a new tattoo or work on an existing tattoo?</span>
+            <div class="choice-grid">
+              <div class="choice"><input id="category-new" name="projectCategory" type="radio" value="New tattoo" checked><label for="category-new">New tattoo</label></div>
+              <div class="choice"><input id="category-cover" name="projectCategory" type="radio" value="Cover-up"><label for="category-cover">Cover-up</label></div>
+              <div class="choice"><input id="category-rework" name="projectCategory" type="radio" value="Rework / refresh"><label for="category-rework">Rework / refresh</label></div>
+              <div class="choice"><input id="category-continuation" name="projectCategory" type="radio" value="Continuation / existing work"><label for="category-continuation">Continuation / existing work</label></div>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="placement">Where would you like the tattoo? *</label>
+              <select class="control" id="placement" name="placement" required>
+                <option value="" disabled selected>Select placement</option>
+                <option>Arm</option><option>Forearm</option><option>Upper arm</option><option>Full sleeve</option>
+                <option>Leg</option><option>Thigh</option><option>Calf</option><option>Full leg</option>
+                <option>Chest</option><option>Back</option><option>Stomach</option><option>Ribs / side</option>
+                <option>Hand</option><option>Neck</option><option>Other / multiple areas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="size">Approximate size *</label>
+              <select class="control" id="size" name="size" required>
+                <option value="" disabled selected>Select approximate size</option>
+                <option>Small – up to 5 cm</option>
+                <option>Medium – 5–15 cm</option>
+                <option>Large – 15–30 cm</option>
+                <option>Half sleeve</option>
+                <option>Full sleeve</option>
+                <option>Large-scale piece / back / chest</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="style">Preferred style *</label>
+              <select class="control" id="style" name="style" required>
+                <option value="" disabled selected>Select a style</option>
+                <option>Black & grey realism</option>
+                <option>Black & grey illustrative</option>
+                <option>Dotwork</option>
+                <option>Colour realism</option>
+                <option>Mixed style</option>
+                <option>Open to discussion</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="colourPreference">Colour preference</label>
+              <select class="control" id="colourPreference" name="colourPreference">
+                <option value="Black & grey" selected>Black & grey</option>
+                <option>Colour</option>
+                <option>Open to advice</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="placementDetails">More detail about placement <span class="optional">Optional</span></label>
+              <input class="control" id="placementDetails" name="placementDetails" type="text" maxlength="180" placeholder="e.g. Outside of right forearm, wrapping slightly towards the inner arm">
+            </div>
+            <div class="field full">
+              <label for="existingWorkDetails">Existing tattoo details <span class="optional">Optional</span></label>
+              <input class="control" id="existingWorkDetails" name="existingWorkDetails" type="text" maxlength="350" placeholder="For cover-ups or reworks, describe the existing tattoo and what you would like to change">
+            </div>
+            <div class="field full">
+              <label for="description">Describe your idea *</label>
+              <textarea class="control" id="description" name="description" minlength="15" maxlength="2200" placeholder="What would you like tattooed? Include the subject, key details, overall feel and anything that is especially important to you. For a cover-up, describe or link to the existing tattoo too." required></textarea>
+              <p class="hint">You don't need a fully formed design. A clear description of the idea and what you like is a good starting point.</p>
+            </div>
+            <div class="field full">
+              <label for="referenceLinks">Reference images or links <span class="optional">Optional</span></label>
+              <textarea class="control" id="referenceLinks" name="referenceLinks" maxlength="1000" placeholder="Paste links to Instagram posts, Pinterest boards, images or other references. Add one link per line."></textarea>
+              <p class="hint">Please use links that can be opened without requesting access. Do not send confidential or sensitive material.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section" id="planning">
+        <div class="section-head">
+          <div class="section-index">03</div>
+          <div class="section-heading">
+            <h2>Planning your session</h2>
+            <p>A few practical details help establish whether the project is a good fit.</p>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="field-grid">
+            <div class="field">
+              <label for="sessions">How many sessions do you expect? *</label>
+              <select class="control" id="sessions" name="sessions" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="single">One session</option>
+                <option value="multiple">Multiple sessions</option>
+                <option value="unsure">I'd like your advice</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Approximate project budget</label>
+              <select class="control" id="budget" name="budget">
+                <option value="Not sure yet" selected>Not sure yet</option>
+                <option>Under £300</option>
+                <option>£300–£500</option>
+                <option>£500–£1,000</option>
+                <option>£1,000–£2,000</option>
+                <option>£2,000+</option>
+              </select>
+              <p class="hint">This is a guide only. A quote can be discussed after reviewing the project.</p>
+            </div>
+            <div class="field">
+              <label for="timeframe">When would you ideally like to start?</label>
+              <select class="control" id="timeframe" name="timeframe">
+                <option value="Flexible / no fixed date" selected>Flexible / no fixed date</option>
+                <option>As soon as suitable availability</option>
+                <option>Within 1–3 months</option>
+                <option>Within 3–6 months</option>
+                <option>6+ months</option>
+                <option>I have a specific date in mind</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label>Which days generally work for you? <span class="optional">Select all that apply</span></label>
+              <div class="check-grid">
+                <div class="check-chip"><input id="day-weekdays" name="daysAvailable" type="checkbox" value="Weekdays"><label for="day-weekdays">Weekdays</label></div>
+                <div class="check-chip"><input id="day-weekends" name="daysAvailable" type="checkbox" value="Weekends"><label for="day-weekends">Weekends</label></div>
+                <div class="check-chip"><input id="day-flexible" name="daysAvailable" type="checkbox" value="Flexible"><label for="day-flexible">Flexible</label></div>
+              </div>
+            </div>
+            <div class="field full">
+              <label for="specificDates">Dates or availability notes <span class="optional">Optional</span></label>
+              <input class="control" id="specificDates" name="specificDates" type="text" maxlength="250" placeholder="Any dates to avoid, deadlines or other availability details">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section" id="final-details">
+        <div class="section-head">
+          <div class="section-index">04</div>
+          <div class="section-heading">
+            <h2>Final details</h2>
+            <p>Anything else I should know before reviewing your enquiry?</p>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="field">
+            <label for="additionalNotes">Additional information <span class="optional">Optional</span></label>
+            <textarea class="control" id="additionalNotes" name="additionalNotes" maxlength="2500" placeholder="Add any other details that may be useful, including relevant existing tattoos, previous work or questions."></textarea>
+          </div>
+          <div class="notice">
+            <p><strong>What happens next?</strong> Your enquiry will be reviewed before any appointment is offered. If the project is suitable, I'll contact you to discuss the design, estimated cost and available dates. A booking is only secured once the details and deposit have been agreed. Submitting this form does not reserve a date.</p>
+          </div>
+          <div class="consent-stack">
+            <label class="consent" for="ageConfirmed">
+              <input id="ageConfirmed" name="ageConfirmed" type="checkbox" value="true" required>
+              <span>I confirm that I am <strong>18 years of age or older</strong>. *</span>
+            </label>
+            <label class="consent" for="privacyConsent">
+              <input id="privacyConsent" name="privacyConsent" type="checkbox" value="true" required>
+              <span>I agree that my details can be used to review and respond to this enquiry, as explained in the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>. This does not confirm a booking. *</span>
+            </label>
+            <label class="consent" for="marketingConsent">
+              <input id="marketingConsent" name="marketingConsent" type="checkbox" value="true">
+              <span>I'd like to receive occasional studio updates and future availability. <em>(Optional)</em></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <div class="submit-row">
+        <p class="submit-copy">Fields marked * are required. Your details are sent securely to the studio for review. Submitting an enquiry does not confirm an appointment.</p>
+        <button class="submit-button" id="submitButton" type="submit">
+          <span id="buttonText">Submit tattoo enquiry</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <div class="status" id="statusMessage" role="status" aria-live="polite"></div>
+    </form>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Daniel Hughes Tattoos</span>
+      <span><a href="/">Home</a> · <a href="/aftercare/">Aftercare</a> · <a href="/privacy.html">Privacy notice</a></span>
+    </footer>
+  </main>
 
   <script>
     (() => {
       "use strict";
       const ENDPOINT = "https://ukaxsqwnkoqbbsufpzga.supabase.co/functions/v1/tattoo-enquiry-intake";
-      const form = document.getElementById("enquiry-form");
-      const stages = Array.from(form.querySelectorAll(".bf-step[data-step]"));
-      const bars = Array.from(document.querySelectorAll("#progress span"));
-      const progress = document.getElementById("progress");
-      const status = document.getElementById("status");
-      const next = document.getElementById("next");
-      const back = document.getElementById("back");
-      const submit = document.getElementById("submit");
-      const contactMethod = document.getElementById("preferredContact");
-      const existingWrap = document.getElementById("existing-details-wrap");
-      let stage = 0;
+      const form = document.getElementById("bookingForm");
+      const submitButton = document.getElementById("submitButton");
+      const buttonText = document.getElementById("buttonText");
+      const statusMessage = document.getElementById("statusMessage");
+      document.getElementById("year").textContent = new Date().getFullYear();
       let sending = false;
-      const requestId = crypto.randomUUID();
+      function createUuid() {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+        const bytes = new Uint8Array(16);
+        window.crypto.getRandomValues(bytes);
+        bytes[6] = (bytes[6] & 0x0f) | 0x40;
+        bytes[8] = (bytes[8] & 0x3f) | 0x80;
+        const hex = Array.from(bytes, value => value.toString(16).padStart(2, "0")).join("");
+        return `${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20)}`;
+      }
+      const requestId = createUuid();
 
-      function showStage(target) {
-        stage = Math.max(0, Math.min(2, target));
-        stages.forEach((section, index) => { section.hidden = index !== stage; });
-        bars.forEach((bar, index) => { bar.classList.toggle("active", index <= stage); });
-        document.getElementById("step-count").textContent = "Step " + (stage + 1) + " of 3";
-        progress.setAttribute("aria-valuenow", String(stage + 1));
-        back.hidden = stage === 0;
-        document.getElementById("back-space").hidden = stage !== 0;
-        next.hidden = stage === 2;
-        submit.hidden = stage !== 2;
-        status.textContent = "";
-        status.classList.remove("is-pending");
-        const title = stages[stage].querySelector("h2");
-        title.setAttribute("tabindex", "-1");
-        title.focus({preventScroll:true});
-        document.getElementById("project-form").scrollIntoView({
-          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-          block: "start"
-        });
+      function showStatus(type, heading, message) {
+        statusMessage.className = `status show ${type}`;
+        statusMessage.replaceChildren();
+        const title = document.createElement("h3");
+        title.textContent = heading;
+        const copy = document.createElement("p");
+        copy.textContent = message;
+        statusMessage.append(title, copy);
+        statusMessage.scrollIntoView({ behavior: "smooth", block: "center" });
       }
 
-      function validateCurrentStage() {
-        const checkedGroups = new Set();
-        const fields = Array.from(stages[stage].querySelectorAll("input, select, textarea"));
-        for (const field of fields) {
-          if (field.type === "radio") {
-            if (checkedGroups.has(field.name)) continue;
-            checkedGroups.add(field.name);
-            const selected = stages[stage].querySelector('input[name="' + field.name + '"]:checked');
-            if (!selected) {
-              status.textContent = "Please choose an option before continuing.";
-              field.focus();
-              return false;
-            }
-          } else if (!field.checkValidity()) {
-            status.textContent = field.validity.valueMissing
-              ? "Please complete the required fields."
-              : "Please check the field highlighted above.";
-            field.focus();
-            field.reportValidity();
-            return false;
-          }
-        }
-
-        if (stage === 2) {
-          const method = contactMethod.value;
-          const requiredContact = method === "phone"
-            ? form.elements.phone
-            : method === "instagram" ? form.elements.instagram : null;
-          if (requiredContact && !requiredContact.value.trim()) {
-            status.textContent = "Please enter your " + (method === "phone" ? "phone number" : "Instagram handle") + " or choose email.";
-            requiredContact.focus();
-            return false;
-          }
-        }
-        status.textContent = "";
-        return true;
-      }
-
-      function toggleExistingDetails() {
-        const selected = form.querySelector('input[name="existingWork"]:checked');
-        const show = !!selected && (selected.value === "Existing tattoo" || selected.value === "Cover-up or rework");
-        existingWrap.hidden = !show;
-      }
-
-      form.querySelectorAll('input[name="existingWork"]').forEach(input => {
-        input.addEventListener("change", toggleExistingDetails);
-      });
-
-      contactMethod.addEventListener("change", () => {
-        const message = contactMethod.value === "phone"
-          ? "Add your phone number above so I can call or text you."
-          : contactMethod.value === "instagram"
-            ? "Add your Instagram handle above so I can find your account."
-            : "I'll reply to the email address you provided.";
-        document.getElementById("contact-hint").textContent = message;
-      });
-
-      next.addEventListener("click", () => {
-        if (validateCurrentStage()) showStage(stage + 1);
-      });
-      back.addEventListener("click", () => showStage(stage - 1));
-      form.addEventListener("keydown", event => {
-        if (event.key === "Enter" && event.target.tagName !== "TEXTAREA" && stage < 2) {
-          event.preventDefault();
-          if (validateCurrentStage()) showStage(stage + 1);
-        }
-      });
-
-      form.addEventListener("submit", async event => {
+      form.addEventListener("submit", async (event) => {
         event.preventDefault();
-        if (sending || !validateCurrentStage()) return;
+        if (sending) return;
+        statusMessage.className = "status";
+        if (!form.reportValidity()) return;
 
         const data = new FormData(form);
         const query = new URLSearchParams(window.location.search);
-        const existingWork = data.get("existingWork") || "Not specified";
-        const briefParts = [
-          "Approximate size: " + (data.get("projectScale") || "Not specified"),
-          "Existing tattoo in area: " + existingWork,
-          data.get("existingWorkDetails") ? "Existing tattoo details: " + data.get("existingWorkDetails") : "",
-          "Project idea: " + data.get("description")
-        ].filter(Boolean);
-        const combinedDescription = briefParts.join("\n\n").slice(0, 3000);
-
+        const honeypot = String(data.get("website") || "").trim();
+        const preferred = String(data.get("contactPreference") || "email");
+        const phone = String(data.get("phone") || "").trim();
+        const instagram = String(data.get("instagram") || "").trim();
+        if (preferred === "phone" && !phone) {
+          showStatus("error", "Add a contact number", "Please enter your mobile number or choose email as your preferred contact method.");
+          document.getElementById("phone").focus();
+          return;
+        }
+        if (preferred === "instagram" && !instagram) {
+          showStatus("error", "Add your Instagram handle", "Please enter your Instagram handle or choose email as your preferred contact method.");
+          document.getElementById("instagram").focus();
+          return;
+        }
+        const placement = [data.get("placement"), data.get("placementDetails")]
+          .map(value => String(value || "").trim()).filter(Boolean).join(" — ").slice(0, 120);
+        const creativeBrief = String(data.get("description") || "").trim();
+        const additionalProjectDetails = [
+          "Work type: " + (data.get("projectCategory") || "Not specified"),
+          "Approximate size: " + (data.get("size") || "Not specified"),
+          "Preferred style: " + (data.get("style") || "Not specified"),
+          "Colour preference: " + (data.get("colourPreference") || "Not specified"),
+          "Existing tattoo: " + (data.get("existingWorkDetails") || "Not specified"),
+          "Days available: " + (data.getAll("daysAvailable").join(", ") || "Not specified"),
+          "Specific dates / availability: " + (data.get("specificDates") || "Not specified"),
+          "Additional information: " + (data.get("additionalNotes") || "Not specified")
+        ];
+        // Preserve the client's own project description ahead of optional metadata if the API limit is reached.
+        const combinedDescription = ["Project idea: " + creativeBrief, ...additionalProjectDetails].join("\n\n").slice(0, 3000);
         const payload = {
           requestId,
-          website: data.get("website"),
-          fullName: data.get("fullName"),
+          website: honeypot,
+          fullName: [data.get("firstName"), data.get("lastName")].map(value => String(value || "").trim()).filter(Boolean).join(" "),
           email: data.get("email"),
-          phone: data.get("phone"),
-          instagram: data.get("instagram"),
-          preferredContact: data.get("preferredContact"),
+          phone,
+          instagram,
+          preferredContact: preferred,
           projectType: data.get("projectType"),
-          placement: data.get("placement"),
+          placement,
           sessions: data.get("sessions"),
           description: combinedDescription,
           referenceLinks: data.get("referenceLinks"),
-          budgetRange: data.get("budgetRange"),
+          budgetRange: data.get("budget"),
           timeframe: data.get("timeframe"),
-          ageConfirmed: data.get("ageConfirmed") === "on",
-          privacyAccepted: data.get("privacyAccepted") === "on",
-          marketingConsent: data.get("marketingConsent") === "on",
+          ageConfirmed: document.getElementById("ageConfirmed").checked,
+          privacyAccepted: document.getElementById("privacyConsent").checked,
+          marketingConsent: document.getElementById("marketingConsent").checked,
           sourcePage: window.location.pathname,
           utm: {
             source: query.get("utm_source") || "",
@@ -471,18 +558,16 @@
           }
         };
 
+        sending = true;
+        submitButton.disabled = true;
+        buttonText.textContent = "Sending enquiry…";
+
         const controller = new AbortController();
         const timeout = window.setTimeout(() => controller.abort(), 15000);
-        sending = true;
-        submit.disabled = true;
-        submit.textContent = "Submitting…";
-        status.classList.add("is-pending");
-        status.textContent = "Sending your enquiry securely…";
-
         try {
           const response = await fetch(ENDPOINT, {
             method: "POST",
-            headers: {"Content-Type":"application/json"},
+            headers: { "Content-Type": "application/json" },
             body: JSON.stringify(payload),
             credentials: "omit",
             mode: "cors",
@@ -492,20 +577,18 @@
           if (!response.ok || result.ok !== true) {
             throw new Error(result.error || "Your enquiry could not be submitted. Please try again.");
           }
-          document.getElementById("form-shell").hidden = true;
-          document.getElementById("success").hidden = false;
-          document.getElementById("success").focus();
-          document.title = "Enquiry received — Daniel Hughes Tattoos";
+          form.reset();
+          showStatus("success", "Your enquiry has been submitted", "Thank you. Your details have been received securely. I'll review the project and contact you using your preferred method if it is a good fit.");
+          submitButton.hidden = true;
         } catch (error) {
-          status.classList.remove("is-pending");
-          status.textContent = error.name === "AbortError"
-            ? "The connection timed out. Please try again. Your enquiry may already have been saved, so avoid submitting it more than once."
-            : (error.message || "Something went wrong. Please try again or email the studio.");
+          showStatus("error", "Your enquiry was not confirmed", error.name === "AbortError"
+            ? "The connection timed out. Your enquiry may already have been received, so please avoid submitting it repeatedly. Contact the studio if you are unsure."
+            : (error.message || "An unexpected error occurred. Please try again or contact the studio."));
         } finally {
           window.clearTimeout(timeout);
           sending = false;
-          submit.disabled = false;
-          submit.innerHTML = 'Send project enquiry <span aria-hidden="true">↗</span>';
+          submitButton.disabled = false;
+          buttonText.textContent = "Submit tattoo enquiry";
         }
       });
     })();
